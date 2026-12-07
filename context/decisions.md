@@ -7,9 +7,9 @@ Setiap keputusan penting dicatat sebagai **Kartu Keputusan** setelah pemilik men
 ```markdown
 ### K-001 — [judul singkat]
 **Tanggal:** YYYY-MM-DD · **Status:** Disetujui / Diganti oleh K-00X
-**Masalahnya:** satu-dua kalimat awam.
+**Masalahnya:** satu-dua kalimat, bebas jargon.
 **Pilihan:**
-1. [A]: penjelasan awam + analogi. Plus / minus.
+1. [A]: penjelasan singkat + contoh konkret. Plus / minus.
 2. [B]: ...
 **Rekomendasi Claude:** [A], karena ...
 **Keputusan pemilik:** [A]

@@ -1,14 +1,14 @@
 # Claude Starter Kit
 
-Kerangka kerja untuk membangun aplikasi bersama **Claude Code**, khusus untuk orang yang **bukan developer**.
+Kerangka kerja untuk pengembangan produk bersama **Claude Code** yang terencana, terdokumentasi, dan dapat diaudit.
 
-Kit ini bukan template kode. Isinya **aturan, alur kerja, dan dokumen** yang membuat Claude bekerja seperti *CTO pendamping*:
-- merencanakan sebelum menulis kode,
-- menjelaskan teknologi dengan bahasa sederhana,
-- membantu Anda mengambil keputusan dengan rekomendasi yang jelas,
-- mencatat semua keputusan dan progres, supaya sesi berikutnya tidak mulai dari nol.
+Kit ini bukan template kode. Isinya **aturan, alur kerja, dan dokumen** yang membuat Claude bekerja sebagai *technical lead* bersama pemilik produk:
+- merencanakan dan mengonfirmasi scope sebelum menulis kode,
+- menyajikan setiap keputusan teknis dengan rekomendasi, trade-off, dan biaya,
+- menegakkan standar kode lewat pemeriksaan otomatis,
+- mencatat keputusan dan progres, sehingga setiap sesi melanjutkan dari posisi yang jelas.
 
-Tujuannya mengganti pola *"prompt terus sampai jalan"* dengan proses yang terarah dan bisa Anda kendalikan.
+Hasilnya: pengembangan berbantuan AI yang konsisten antar sesi dan antar project, dengan dokumentasi yang siap ditunjukkan ke tim, klien, atau investor.
 
 ---
 
@@ -22,12 +22,12 @@ PLAYBOOK.md               Panduan Anda: tahapan project + prompt siap-copy
   skills/                 Alur kerja yang bisa dipanggil dengan /nama
 context/                  "Memori" project, dibaca Claude sebelum bekerja
   project-overview.md     [ISI] Apa yang dibangun, untuk siapa, apa yang TIDAK dibangun
-  tech-stack.md           Peta teknologi dalam bahasa awam
+  tech-stack.md           Ringkasan teknologi untuk stakeholder
   architecture.md         Detail teknis untuk Claude
   build-plan.md           [ISI] Daftar fitur bernomor
   progress-tracker.md     Posisi kerja saat ini (diperbarui tiap sesi)
   decisions.md            Kartu Keputusan yang sudah Anda setujui
-  glossary.md             Kamus istilah teknis dalam bahasa awam
+  glossary.md             Kamus istilah project
   code-standards.md       Standar kode (untuk Claude)
   testing.md              Definisi "selesai" dan cara menguji
   library-docs.md         Catatan library, mencegah Claude mengarang
@@ -47,7 +47,7 @@ Ketik di Claude Code:
 | `/start-session` | Setiap membuka sesi: Claude membaca progres dan mengonfirmasi rencana hari ini |
 | `/new-feature 03` | Mengerjakan satu fitur bernomor sampai tuntas |
 | `/decide` | Ada pilihan teknis: Claude membuat Kartu Keputusan |
-| `/explain` | Tidak paham istilah atau teknologi: Claude menjelaskan dengan bahasa awam |
+| `/explain` | Penjelasan ringkas sebuah istilah, teknologi, atau bagian kode |
 | `/debug` | Ada error: Claude mencari akar masalah dulu, tidak menebak-nebak |
 | `/build-ui` | Membuat tampilan: wajib ada referensi desain |
 | `/audit` | Memeriksa apakah hasil kerja masih sesuai standar |
@@ -67,9 +67,9 @@ Ketik di Claude Code:
 3. **Anda memegang keputusan produk; Claude menjelaskan keputusan teknis.**
 4. **Semua tercatat.** Progres, keputusan, istilah, dan pelajaran disimpan di `context/`.
 5. **Pemeriksaan otomatis.** Mesin yang menegakkan aturan, bukan hanya tulisan.
-6. **Kalau buntu, berhenti dan selidiki.** Jangan mengulang prompt yang sama sampai kebetulan berhasil.
+6. **Diagnosis sebelum perbaikan.** Setelah 2 percobaan gagal, berhenti, kumpulkan bukti, lalu lanjutkan dengan konteks baru.
 
 ## Kredit
 
 - Struktur `context/`, gerbang UI, dan alur `/plan-app` → `/new-feature` → `/update-context` diadaptasi dari [claude-context-kit](https://github.com/Asdarsaid377/claude-context-kit).
-- Tips vibe coding dari video *Motion Designers Need to Learn Vibe Coding* (Jake In Motion): beri AI peran, rencanakan dulu, suruh AI bertanya, gunakan pesan error yang jelas, mulai sesi baru kalau buntu, dan simpan pengetahuan di project.
+- Praktik AI-assisted development dari Jake In Motion: peran yang jelas untuk AI, rencana sebelum kode, klarifikasi sebelum eksekusi, pesan error yang deskriptif, konteks baru saat buntu, dan pengetahuan project yang terdokumentasi.

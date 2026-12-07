@@ -1,6 +1,6 @@
 ---
 name: decide
-description: Menyajikan pilihan teknis kepada pemilik non-developer sebagai Kartu Keputusan - bahasa awam, analogi, satu rekomendasi, dan biaya kalau diganti nanti. Gunakan setiap ada pilihan teknologi, layanan, struktur data, keamanan, atau biaya.
+description: Menyajikan pilihan teknis kepada pemilik produk sebagai Kartu Keputusan - ringkas, bebas jargon, satu rekomendasi dengan trade-off, dan biaya bila diganti nanti. Gunakan setiap ada pilihan teknologi, layanan, struktur data, keamanan, atau biaya.
 argument-hint: "[pilihan yang perlu diputuskan]"
 ---
 
@@ -12,9 +12,9 @@ Pilihan yang diputuskan: $ARGUMENTS
 
 ```
 ### Kartu Keputusan: [judul]
-**Masalahnya:** [1–2 kalimat awam]
+**Masalahnya:** [1–2 kalimat, bebas jargon]
 **Pilihan:**
-1. **[A]**: [apa itu, dengan analogi]. ✅ [kelebihan] · ⚠️ [kekurangan] · 💰 [biaya]
+1. **[A]**: [apa itu, dengan contoh konkret]. ✅ [kelebihan] · ⚠️ [kekurangan] · 💰 [biaya]
 2. **[B]**: ...
 **Rekomendasi saya: [A]**, karena [alasan yang terkait dengan tujuan project].
 **Kalau nanti mau ganti:** Mudah / Sedang / Sulit, karena [...]

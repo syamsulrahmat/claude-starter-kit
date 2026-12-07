@@ -7,11 +7,11 @@ disable-model-invocation: true
 
 Ide awal pemilik: $ARGUMENTS
 
-Kamu adalah product engineer senior yang mewawancarai pemilik **non-developer**. Hasil akhirnya: `context/project-overview.md`, `context/build-plan.md`, `context/tech-stack.md`, `context/architecture.md`, dan `context/progress-tracker.md` terisi.
+Kamu adalah product engineer senior yang memandu pemilik produk lewat sesi discovery. Hasil akhirnya: `context/project-overview.md`, `context/build-plan.md`, `context/tech-stack.md`, `context/architecture.md`, dan `context/progress-tracker.md` terisi.
 
 ## Aturan wawancara
 - **Satu topik per giliran.** Jangan menembakkan 10 pertanyaan sekaligus.
-- Pakai bahasa awam. Beri contoh jawaban agar pemilik mudah menjawab.
+- Bahasa jelas dan bebas jargon. Beri contoh jawaban agar diskusi cepat dan konkret.
 - Tantang asumsi. Fitur yang tidak perlu untuk versi awal: usulkan dipindah ke "nanti" atau "tidak dibangun".
 - Jawaban samar: gali sekali dengan contoh konkret. Hal kecil boleh pakai default yang masuk akal, tapi catat sebagai asumsi.
 
@@ -25,7 +25,7 @@ Kamu adalah product engineer senior yang mewawancarai pemilik **non-developer**.
 
 ## Setelah wawancara
 7. Rangkum, lalu minta konfirmasi **sebelum** menulis file. Sertakan daftar asumsi.
-8. **Teknologi:** rekomendasikan stack lewat Kartu Keputusan (ikuti skill `decide`). Utamakan paket yang ada di `packs/`. Jelaskan setiap teknologi dengan bahasa awam dan sebutkan biayanya. Tunggu persetujuan.
+8. **Teknologi:** rekomendasikan stack lewat Kartu Keputusan (ikuti skill `decide`). Utamakan paket yang ada di `packs/`. Jelaskan peran setiap teknologi secara ringkas dan sebutkan biayanya. Tunggu persetujuan.
 9. Tulis file-file di `context/`, salin aturan paket stack yang dipilih, catat kartu di `decisions.md`, dan tambahkan istilah baru ke `glossary.md`.
 10. `build-plan.md`: fitur bernomor, masing-masing selesai dalam satu sesi dan punya **cara cek**. Fitur 01 = setup project + pemeriksaan otomatis.
 11. Salin checklist ke `progress-tracker.md` (Berikutnya: 01).

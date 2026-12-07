@@ -1,17 +1,17 @@
 # Paket: web-vite-react
 
-## Penjelasan awam
-Aplikasi yang **berjalan sepenuhnya di browser** pengguna, tanpa server khusus untuk mengolah data. Hasil build-nya berupa file statis yang bisa disajikan dari mana saja, misalnya Docker + Nginx di Unraid.
+## Ringkasan
+Aplikasi web *client-side*: seluruh logika berjalan di browser pengguna tanpa backend. Output build berupa file statis yang bisa di-host di mana saja (CDN, Nginx, Docker).
 
-| Teknologi | Apa itu |
+| Teknologi | Peran |
 | :--- | :--- |
-| **TypeScript** | Bahasa pemrograman JavaScript yang lebih ketat, sehingga kesalahan ketahuan sebelum aplikasi dijalankan. *Analogi:* pengecek ejaan untuk logika. |
-| **React** | Library untuk menyusun tampilan dari potongan-potongan (komponen). *Analogi:* smart object di Photoshop yang dipakai ulang. |
-| **Vite** | Alat yang menjalankan aplikasi saat dikembangkan dan menyusunnya menjadi file siap pakai (build). |
-| **Tailwind CSS** | Cara menulis gaya tampilan (warna, jarak) langsung di komponen, dengan nilai dari token desain. |
-| **Zustand** | Tempat menyimpan "keadaan" aplikasi (file apa yang dibuka, zoom berapa) yang dibaca banyak komponen. |
-| **Vitest** | Penjalan test otomatis. |
-| **ESLint / Prettier** | Pemeriksa kesalahan umum / perapi format kode otomatis. |
+| **TypeScript** | Bahasa utama. Sistem tipe statis menangkap kesalahan sebelum aplikasi dijalankan. |
+| **React** | Library UI berbasis komponen. |
+| **Vite** | Dev server dan build tool; menghasilkan bundle statis yang siap di-deploy. |
+| **Tailwind CSS** | Styling berbasis utility class, dengan nilai dari design token. |
+| **Zustand** | State management global yang ringan. |
+| **Vitest** | Test runner untuk unit test. |
+| **ESLint / Prettier** | Linter (deteksi kesalahan dan pola berisiko) dan formatter (gaya kode seragam). |
 
 ## Yang dipasang
 - `files/eslint.config.js`, `files/.prettierrc.json`, `files/.prettierignore`: pemeriksa kode.

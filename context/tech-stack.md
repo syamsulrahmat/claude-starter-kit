@@ -1,15 +1,15 @@
 # Peta Teknologi
 
-Dokumen ini untuk **pemilik project**: setiap teknologi dijelaskan dengan bahasa awam. Detail teknis untuk Claude ada di `architecture.md`.
+Ringkasan teknologi untuk pemilik produk dan stakeholder (tim, klien, investor): apa, kenapa dipilih, dan biayanya. Detail teknis untuk Claude ada di `architecture.md`.
 
-> **TEMPLATE:** Diisi Claude setelah Kartu Keputusan teknologi disetujui. Setiap baris harus bisa dipahami orang yang bukan developer.
+> **TEMPLATE:** Diisi Claude setelah Kartu Keputusan teknologi disetujui. Setiap baris harus bisa dipahami stakeholder tanpa latar belakang teknis.
 
 ## Gambaran besar
-`[ISI]` 3–5 kalimat: aplikasi ini terdiri dari bagian apa saja dan bagaimana bagian-bagian itu bekerja sama. Contoh analogi: "Seperti restoran: tampilan = ruang makan, server = dapur, database = gudang bahan."
+`[ISI]` 3–5 kalimat: aplikasi ini terdiri dari bagian apa saja dan bagaimana bagian-bagian itu bekerja sama. Contoh: "Aplikasi web statis yang berjalan di browser; seluruh pemrosesan gambar dilakukan di GPU perangkat pengguna; hosting di server internal via Docker."
 
 ## Daftar teknologi
 
-| Teknologi | Apa itu (bahasa awam) | Tugasnya di project ini | Kenapa dipilih | Biaya |
+| Teknologi | Apa itu (ringkas) | Tugasnya di project ini | Kenapa dipilih | Biaya |
 | :--- | :--- | :--- | :--- | :--- |
 | `[ISI]` | | | (link ke kartu di `decisions.md`) | Gratis / berbayar |
 

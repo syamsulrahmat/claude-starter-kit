@@ -1,6 +1,6 @@
 # Architecture
 
-Detail teknis untuk Claude. Penjelasan awam untuk pemilik ada di `tech-stack.md`.
+Detail teknis untuk Claude. Ringkasan untuk stakeholder ada di `tech-stack.md`.
 
 > **TEMPLATE:** Isi setelah stack dipilih. Mulai dari `packs/<stack>/architecture.md` jika ada.
 

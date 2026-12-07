@@ -49,7 +49,7 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
    /new-feature [nomor]
    ```
 2. Kalau Claude berhenti dan bertanya, itu memang disengaja. Jawab pertanyaannya.
-3. **Cek sendiri** hasilnya mengikuti langkah dari Claude. Jangan langsung bilang "ok lanjut".
+3. **Verifikasi** hasilnya mengikuti langkah dari Claude sebelum menyetujui.
 4. Tutup sesi dengan:
    ```
    /end-session
@@ -71,12 +71,12 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 /start-session
 ```
 
-**Ada pilihan teknis yang membingungkan:**
+**Ada pilihan teknis yang perlu diputuskan:**
 ```
 /decide [jelaskan pilihannya, misalnya: perlu login pengguna atau tidak?]
 ```
 
-**Tidak paham istilah:**
+**Butuh penjelasan istilah atau teknologi:**
 ```
 /explain [istilah atau teknologi]
 ```
@@ -93,7 +93,7 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 
 **Mau menambah library atau layanan baru:**
 ```
-Saya ingin memakai [nama] untuk [kebutuhan]. Sebelum memasang: jelaskan dengan bahasa awam apa itu, cek versi terbaru dan dokumentasi resminya, sebutkan biaya dan risikonya, lalu buat Kartu Keputusan. Setelah saya setuju dan selesai dipasang, catat di context/library-docs.md.
+Saya ingin memakai [nama] untuk [kebutuhan]. Sebelum memasang: jelaskan singkat apa itu, cek versi terbaru dan dokumentasi resminya, sebutkan biaya dan risikonya, lalu buat Kartu Keputusan. Setelah saya setuju dan selesai dipasang, catat di context/library-docs.md.
 ```
 
 **Tampilan belum sesuai desain:**
@@ -110,8 +110,8 @@ Halaman [nama] belum sesuai context/designs/[file]. Sebutkan perbedaannya satu p
 
 ## Anti-pattern (jangan lakukan)
 
-- "Buatkan seluruh aplikasinya sekaligus." Hasilnya kode banyak yang tidak teruji.
-- Mengulang prompt yang sama sampai kebetulan berhasil.
+- Meminta seluruh aplikasi dibangun sekaligus. Hasilnya volume kode besar yang tidak terverifikasi.
+- Mengulang perbaikan tanpa diagnosis. Ikuti aturan eskalasi `/debug`.
 - Satu sesi panjang untuk banyak fitur. Dokumen di `context/` adalah memorinya, jadi sesi boleh pendek.
 - Menyetujui hasil tanpa mencobanya sendiri.
 - Menutup sesi tanpa `/end-session`.

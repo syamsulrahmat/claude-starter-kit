@@ -16,7 +16,7 @@ Fitur: $ARGUMENTS (kosong = ambil "Berikutnya" dari `context/progress-tracker.md
    - Logika → tulis test.
    - Butuh library baru → Kartu Keputusan.
 6. **Uji:** jalankan semua pemeriksaan otomatis (format, lint, test, build) sampai hijau. Gagal 2 kali dengan cara yang sama → ikuti aturan eskalasi (`/debug`).
-7. **Laporkan:** apa yang berubah (bahasa awam), **langkah cek untuk pemilik** (konkret: buka apa, klik apa, harus terlihat apa), dan apa yang belum.
+7. **Laporkan:** apa yang berubah (ringkas, bebas jargon), **langkah cek untuk pemilik** (konkret: buka apa, klik apa, harus terlihat apa), dan apa yang belum.
 8. Setelah pemilik mengonfirmasi: commit (Conventional Commit), perbarui `progress-tracker.md`, `ui/registry.md`, dan `glossary.md`.
 
 Jangan menyentuh fitur berikutnya sebelum fitur ini tuntas.
