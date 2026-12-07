@@ -1,6 +1,6 @@
 ---
 name: end-session
-description: Menutup sesi kerja dengan menyinkronkan semua dokumen hidup (progres, keputusan, kamus, registry, library, lessons learned), memastikan pekerjaan tersimpan, dan mengingatkan pemilik untuk push.
+description: Menutup sesi kerja dengan menyinkronkan semua dokumen hidup (progres, keputusan, kamus, registry, library, README, lessons learned), memastikan pekerjaan tersimpan, dan mengingatkan pemilik untuk push.
 disable-model-invocation: true
 ---
 
@@ -12,6 +12,7 @@ disable-model-invocation: true
    - `ui/registry.md`: komponen baru atau yang berubah
    - `library-docs.md`: library baru
    - `.env.example`: nama variabel env baru (tanpa nilai)
+   - `README.md`: bagian status, fitur, dan "Cara menjalankan" bila ada yang berubah (misalnya fitur selesai atau perintah baru)
 3. **Tanyakan ke diri sendiri:** "Apa yang di sesi ini membuat saya salah, bingung, atau berputar-putar?" Catat di `lessons-learned.md`. Tandai `[KIT]` jika berlaku untuk semua project. Usulkan tambahan aturan ke `CLAUDE.md` bila perlu (dengan persetujuan pemilik).
 4. **Simpan:** pekerjaan yang belum di-commit → commit dengan pesan yang jelas (setelah pemilik setuju jika masih setengah jadi).
 5. **Laporkan** ke pemilik maksimal 6 baris: yang selesai, yang berikutnya, dan pengingat: *"Jalankan `git push` untuk mengunggah cadangan ke GitHub."*
