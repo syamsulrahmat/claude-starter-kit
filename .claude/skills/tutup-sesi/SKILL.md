@@ -1,0 +1,17 @@
+---
+name: tutup-sesi
+description: Menutup sesi kerja dengan menyinkronkan semua dokumen hidup (progres, keputusan, kamus, registry, library, lessons learned), memastikan pekerjaan tersimpan, dan mengingatkan pemilik untuk push.
+disable-model-invocation: true
+---
+
+1. **Bandingkan** apa yang berubah di sesi ini (`git status`, `git log` sejak sesi dimulai) dengan dokumen di `context/`.
+2. **Perbarui:**
+   - `progress-tracker.md`: checklist, Status (terakhir selesai / berikutnya / penghalang), satu baris log sesi, dan catatan untuk sesi berikutnya
+   - `decisions.md`: kartu yang disetujui di sesi ini
+   - `glossary.md`: istilah baru yang muncul
+   - `ui/registry.md`: komponen baru atau yang berubah
+   - `library-docs.md`: library baru
+   - `.env.example`: nama variabel env baru (tanpa nilai)
+3. **Tanyakan ke diri sendiri:** "Apa yang di sesi ini membuat saya salah, bingung, atau berputar-putar?" Catat di `lessons-learned.md`. Tandai `[KIT]` jika berlaku untuk semua project. Usulkan tambahan aturan ke `CLAUDE.md` bila perlu (dengan persetujuan pemilik).
+4. **Simpan:** pekerjaan yang belum di-commit → commit dengan pesan yang jelas (setelah pemilik setuju jika masih setengah jadi).
+5. **Laporkan** ke pemilik maksimal 6 baris: yang selesai, yang berikutnya, dan pengingat: *"Jalankan `git push` untuk mengunggah cadangan ke GitHub."*

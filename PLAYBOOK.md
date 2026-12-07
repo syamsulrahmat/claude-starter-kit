@@ -1,0 +1,130 @@
+# Playbook
+
+Panduan langkah demi langkah untuk membangun project bersama Claude, dengan prompt yang siap disalin.
+
+**Aturan emas:** jangan melompati tahap. Revisi di atas kertas itu murah; revisi setelah kode jadi itu mahal.
+
+---
+
+## Tahap 0: Persiapan (sekali per project)
+
+1. Buat repo baru dari template ini (tombol **Use this template** di GitHub), lalu salin ke komputer atau server Anda.
+2. Buka folder project di VS Code, lalu buka Claude Code.
+
+## Tahap 1: Ide → Rencana
+
+```
+/mulai-project [ceritakan ide Anda dalam 1–3 kalimat]
+```
+
+Claude akan mewawancarai Anda satu topik per giliran: masalah, pengguna, alur, fitur awal, data, dan batasan. Setelah itu Claude merangkum, meminta persetujuan, lalu menulis rencana. Claude juga merekomendasikan teknologi lewat **Kartu Keputusan**.
+
+**Sebelum lanjut, pastikan:**
+- [ ] `context/project-overview.md` terisi, termasuk bagian **Tidak Dibangun**
+- [ ] `context/build-plan.md` berisi fitur bernomor (01, 02, …)
+- [ ] `context/tech-stack.md` terisi, dan Anda paham kenapa setiap teknologi dipilih
+- [ ] Anda sudah membaca ulang semuanya dan setuju
+
+## Tahap 2: Desain (kalau ada tampilan)
+
+Taruh gambar referensi di `context/designs/` (screenshot, export Figma, atau desain dari Claude Design), lalu:
+
+```
+Baca semua gambar di context/designs/. Ambil warna, font, jarak, dan sudut membulat yang berulang, lalu isi context/ui/tokens.md dan context/ui/rules.md. Tunjukkan dulu ke saya sebelum menyimpan, dan tandai nilai yang kamu ragukan.
+```
+
+## Tahap 3: Fondasi (fitur 01)
+
+```
+/fitur-baru 01
+```
+
+Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan memberi langkah untuk Anda cek sendiri, misalnya "buka alamat ini, harusnya muncul halaman kosong berwarna X".
+
+## Tahap 4: Siklus utama (ulangi per fitur)
+
+1. **Satu sesi untuk satu fitur.** Buka sesi baru, lalu ketik:
+   ```
+   /mulai-sesi
+   /fitur-baru [nomor]
+   ```
+2. Kalau Claude berhenti dan bertanya, itu memang disengaja. Jawab pertanyaannya.
+3. **Cek sendiri** hasilnya mengikuti langkah dari Claude. Jangan langsung bilang "ok lanjut".
+4. Tutup sesi dengan:
+   ```
+   /tutup-sesi
+   ```
+5. Unggah cadangan ke GitHub: `git push`.
+
+**Checklist per fitur:**
+- [ ] Pemeriksaan otomatis hijau
+- [ ] Anda sudah mencoba sendiri dan hasilnya sesuai
+- [ ] Progres tercatat
+- [ ] Titik simpan (commit) dibuat
+
+---
+
+## Prompt situasional
+
+**Melanjutkan di sesi baru:**
+```
+/mulai-sesi
+```
+
+**Ada pilihan teknis yang membingungkan:**
+```
+/keputusan [jelaskan pilihannya, misalnya: perlu login pengguna atau tidak?]
+```
+
+**Tidak paham istilah:**
+```
+/jelaskan [istilah atau teknologi]
+```
+
+**Ada error:**
+```
+/debug [apa yang terjadi, langkah yang Anda lakukan, dan pesan error atau screenshot]
+```
+
+**Claude mulai melenceng dari aturan:**
+```
+/audit
+```
+
+**Mau menambah library atau layanan baru:**
+```
+Saya ingin memakai [nama] untuk [kebutuhan]. Sebelum memasang: jelaskan dengan bahasa awam apa itu, cek versi terbaru dan dokumentasi resminya, sebutkan biaya dan risikonya, lalu buat Kartu Keputusan. Setelah saya setuju dan selesai dipasang, catat di context/library-docs.md.
+```
+
+**Tampilan belum sesuai desain:**
+```
+Halaman [nama] belum sesuai context/designs/[file]. Sebutkan perbedaannya satu per satu, lalu perbaiki. Jangan mengubah bagian lain.
+```
+
+**Sesi terasa berputar-putar (Claude bilang "sudah diperbaiki" tapi tetap rusak):**
+1. Ketik `/debug`, lalu minta Claude membuat **ringkasan masalah**.
+2. Buka **sesi baru** dan tempel ringkasan itu.
+3. Setelah ketemu solusinya, minta penjelasannya dan catat di `context/lessons-learned.md`.
+
+---
+
+## Anti-pattern (jangan lakukan)
+
+- "Buatkan seluruh aplikasinya sekaligus." Hasilnya kode banyak yang tidak teruji.
+- Mengulang prompt yang sama sampai kebetulan berhasil.
+- Satu sesi panjang untuk banyak fitur. Dokumen di `context/` adalah memorinya, jadi sesi boleh pendek.
+- Menyetujui hasil tanpa mencobanya sendiri.
+- Menutup sesi tanpa `/tutup-sesi`.
+- Memasang library atau layanan tanpa Kartu Keputusan.
+
+---
+
+## Ringkasan
+
+```
+Tahap 0  buat repo dari template
+Tahap 1  /mulai-project → rencana + teknologi disetujui
+Tahap 2  desain → token tampilan
+Tahap 3  /fitur-baru 01 → fondasi dicek
+Tahap 4  ulangi: /mulai-sesi → /fitur-baru N → cek sendiri → /tutup-sesi → git push
+```
