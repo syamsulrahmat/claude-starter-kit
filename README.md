@@ -68,8 +68,3 @@ Ketik di Claude Code:
 4. **Semua tercatat.** Progres, keputusan, istilah, dan pelajaran disimpan di `context/`.
 5. **Pemeriksaan otomatis.** Mesin yang menegakkan aturan, bukan hanya tulisan.
 6. **Diagnosis sebelum perbaikan.** Setelah 2 percobaan gagal, berhenti, kumpulkan bukti, lalu lanjutkan dengan konteks baru.
-
-## Kredit
-
-- Struktur `context/`, gerbang UI, dan alur `/plan-app` → `/new-feature` → `/update-context` diadaptasi dari [claude-context-kit](https://github.com/Asdarsaid377/claude-context-kit).
-- Praktik AI-assisted development dari Jake In Motion: peran yang jelas untuk AI, rencana sebelum kode, klarifikasi sebelum eksekusi, pesan error yang deskriptif, konteks baru saat buntu, dan pengetahuan project yang terdokumentasi.
