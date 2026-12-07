@@ -1,6 +1,6 @@
 # Project Overview
 
-> **TEMPLATE:** Isi lewat `/mulai-project`. Claude: jika masih ada `[ISI]`, BERHENTI dan tawarkan `/mulai-project`.
+> **TEMPLATE:** Isi lewat `/start-project`. Claude: jika masih ada `[ISI]`, BERHENTI dan tawarkan `/start-project`.
 
 ## Tentang
 `[ISI]` Apa aplikasinya, untuk siapa, dan apa yang bisa dilakukan pengguna. Maksimal 2 paragraf.

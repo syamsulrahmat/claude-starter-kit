@@ -43,21 +43,21 @@ Ketik di Claude Code:
 
 | Perintah | Kapan dipakai |
 | :--- | :--- |
-| `/mulai-project` | Project baru: Claude mewawancarai Anda, lalu menyusun rencana |
-| `/mulai-sesi` | Setiap membuka sesi: Claude membaca progres dan mengonfirmasi rencana hari ini |
-| `/fitur-baru 03` | Mengerjakan satu fitur bernomor sampai tuntas |
-| `/keputusan` | Ada pilihan teknis: Claude membuat Kartu Keputusan |
-| `/jelaskan` | Tidak paham istilah atau teknologi: Claude menjelaskan dengan bahasa awam |
+| `/start-project` | Project baru: Claude mewawancarai Anda, lalu menyusun rencana |
+| `/start-session` | Setiap membuka sesi: Claude membaca progres dan mengonfirmasi rencana hari ini |
+| `/new-feature 03` | Mengerjakan satu fitur bernomor sampai tuntas |
+| `/decide` | Ada pilihan teknis: Claude membuat Kartu Keputusan |
+| `/explain` | Tidak paham istilah atau teknologi: Claude menjelaskan dengan bahasa awam |
 | `/debug` | Ada error: Claude mencari akar masalah dulu, tidak menebak-nebak |
 | `/build-ui` | Membuat tampilan: wajib ada referensi desain |
 | `/audit` | Memeriksa apakah hasil kerja masih sesuai standar |
-| `/tutup-sesi` | Akhir sesi: memperbarui progres, keputusan, dan pelajaran |
+| `/end-session` | Akhir sesi: memperbarui progres, keputusan, dan pelajaran |
 
 ## Cara pakai untuk project baru
 
 1. Di GitHub, klik **Use this template** di halaman repo ini, atau salin semua file ke folder project baru.
-2. Pilih paket teknologi di `packs/` (Claude bisa membantu memilih lewat `/mulai-project`).
-3. Buka Claude Code di folder project, lalu ketik `/mulai-project`.
+2. Pilih paket teknologi di `packs/` (Claude bisa membantu memilih lewat `/start-project`).
+3. Buka Claude Code di folder project, lalu ketik `/start-project`.
 4. Ikuti [PLAYBOOK.md](./PLAYBOOK.md).
 
 ## Prinsip

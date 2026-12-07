@@ -1,6 +1,6 @@
 # Progress Tracker
 
-Diperbarui di setiap `/tutup-sesi`. Claude yang membaca file ini harus langsung tahu: posisi sekarang, apa berikutnya, dan apa yang perlu diingat.
+Diperbarui di setiap `/end-session`. Claude yang membaca file ini harus langsung tahu: posisi sekarang, apa berikutnya, dan apa yang perlu diingat.
 
 ## Status
 **Fase:** `[ISI]`

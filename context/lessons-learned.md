@@ -1,6 +1,6 @@
 # Lessons Learned
 
-Pelajaran dari kesalahan atau kebuntuan, supaya tidak terulang. Diisi saat `/tutup-sesi` atau setelah `/debug`.
+Pelajaran dari kesalahan atau kebuntuan, supaya tidak terulang. Diisi saat `/end-session` atau setelah `/debug`.
 
 Format: **Tanggal — masalah → akar penyebab → solusi → aturan baru (jika ada)**
 

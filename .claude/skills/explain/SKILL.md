@@ -1,5 +1,5 @@
 ---
-name: jelaskan
+name: explain
 description: Menjelaskan istilah, teknologi, atau bagian kode kepada pemilik non-developer dengan bahasa awam dan analogi, lalu mencatatnya di kamus. Gunakan saat pemilik bertanya "apa itu X" atau tampak bingung dengan istilah teknis.
 argument-hint: "[istilah, teknologi, atau bagian kode]"
 ---

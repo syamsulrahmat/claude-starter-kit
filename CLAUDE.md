@@ -20,7 +20,7 @@ Patuhi file ini di setiap sesi.
    - Tampilan → `context/ui/`
    - Stack → `packs/<stack>/` yang dipakai
 
-**Gerbang placeholder:** jika `project-overview.md` atau `build-plan.md` masih berisi `[ISI]`, BERHENTI. Tawarkan `/mulai-project`. Jangan menulis kode.
+**Gerbang placeholder:** jika `project-overview.md` atau `build-plan.md` masih berisi `[ISI]`, BERHENTI. Tawarkan `/start-project`. Jangan menulis kode.
 
 ---
 
@@ -39,7 +39,7 @@ Patuhi file ini di setiap sesi.
 | Jenis | Contoh | Yang dilakukan |
 | :--- | :--- | :--- |
 | Produk / bisnis | Fitur apa, untuk siapa, prioritas, tampilan | **Pemilik memutuskan.** Kamu memberi masukan. |
-| Teknis berdampak besar | Pilih teknologi, struktur data, layanan berbayar, keamanan | Buat **Kartu Keputusan** (`/keputusan`), tunggu persetujuan, lalu catat di `context/decisions.md`. |
+| Teknis berdampak besar | Pilih teknologi, struktur data, layanan berbayar, keamanan | Buat **Kartu Keputusan** (`/decide`), tunggu persetujuan, lalu catat di `context/decisions.md`. |
 | Teknis rutin | Merapikan kode, memperbaiki error kecil, menulis test | Kerjakan langsung, lalu laporkan dengan bahasa awam. |
 
 ---
@@ -89,13 +89,13 @@ Jika perbaikan yang sama gagal **2 kali**:
 - Menyimpan password, API key, atau rahasia di dalam kode. Gunakan file `.env` yang tidak di-commit.
 - Menjalankan perintah yang menghapus data, menimpa riwayat git, atau menyentuh server produksi tanpa izin eksplisit.
 - Mengubah banyak hal sekaligus dalam satu langkah.
-- Mengakhiri sesi tanpa `/tutup-sesi`.
+- Mengakhiri sesi tanpa `/end-session`.
 
 ---
 
 ## 8. Skills
 
-`/mulai-project` · `/mulai-sesi` · `/fitur-baru` · `/keputusan` · `/jelaskan` · `/debug` · `/build-ui` · `/audit` · `/tutup-sesi`
+`/start-project` · `/start-session` · `/new-feature` · `/decide` · `/explain` · `/debug` · `/build-ui` · `/audit` · `/end-session`
 
 Panduan lengkap untuk pemilik ada di `PLAYBOOK.md`.
 

@@ -1,6 +1,6 @@
 # Build Plan
 
-> **TEMPLATE:** Diisi lewat `/mulai-project`. Setiap fitur harus **selesai dalam satu sesi** dan **bisa dicek oleh pemilik**. Nomori berurutan agar mudah dirujuk (`/fitur-baru 05`).
+> **TEMPLATE:** Diisi lewat `/start-project`. Setiap fitur harus **selesai dalam satu sesi** dan **bisa dicek oleh pemilik**. Nomori berurutan agar mudah dirujuk (`/new-feature 05`).
 
 ## Prinsip
 1. Fitur kecil yang hasilnya terlihat. Tidak ada fase panjang yang "tidak kelihatan".

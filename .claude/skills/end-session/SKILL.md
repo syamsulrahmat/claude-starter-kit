@@ -1,5 +1,5 @@
 ---
-name: tutup-sesi
+name: end-session
 description: Menutup sesi kerja dengan menyinkronkan semua dokumen hidup (progres, keputusan, kamus, registry, library, lessons learned), memastikan pekerjaan tersimpan, dan mengingatkan pemilik untuk push.
 disable-model-invocation: true
 ---

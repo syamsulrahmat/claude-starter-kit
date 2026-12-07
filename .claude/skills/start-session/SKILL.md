@@ -1,5 +1,5 @@
 ---
-name: mulai-sesi
+name: start-session
 description: Membuka sesi kerja dengan membaca progres dan konteks project, lalu mengonfirmasi rencana hari ini dengan pemilik sebelum bekerja.
 disable-model-invocation: true
 ---

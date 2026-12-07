@@ -1,5 +1,5 @@
 ---
-name: mulai-project
+name: start-project
 description: Mengubah ide kasar menjadi rencana project lewat wawancara terstruktur, lalu merekomendasikan teknologi dengan Kartu Keputusan. Gunakan di awal project baru atau saat project-overview.md masih berisi [ISI].
 argument-hint: "[ide aplikasi dalam 1-3 kalimat]"
 disable-model-invocation: true
@@ -25,11 +25,11 @@ Kamu adalah product engineer senior yang mewawancarai pemilik **non-developer**.
 
 ## Setelah wawancara
 7. Rangkum, lalu minta konfirmasi **sebelum** menulis file. Sertakan daftar asumsi.
-8. **Teknologi:** rekomendasikan stack lewat Kartu Keputusan (ikuti skill `keputusan`). Utamakan paket yang ada di `packs/`. Jelaskan setiap teknologi dengan bahasa awam dan sebutkan biayanya. Tunggu persetujuan.
+8. **Teknologi:** rekomendasikan stack lewat Kartu Keputusan (ikuti skill `decide`). Utamakan paket yang ada di `packs/`. Jelaskan setiap teknologi dengan bahasa awam dan sebutkan biayanya. Tunggu persetujuan.
 9. Tulis file-file di `context/`, salin aturan paket stack yang dipilih, catat kartu di `decisions.md`, dan tambahkan istilah baru ke `glossary.md`.
 10. `build-plan.md`: fitur bernomor, masing-masing selesai dalam satu sesi dan punya **cara cek**. Fitur 01 = setup project + pemeriksaan otomatis.
 11. Salin checklist ke `progress-tracker.md` (Berikutnya: 01).
-12. Sampaikan langkah berikutnya: desain ke `context/designs/` (kalau ada tampilan), lalu `/fitur-baru 01`.
+12. Sampaikan langkah berikutnya: desain ke `context/designs/` (kalau ada tampilan), lalu `/new-feature 01`.
 
 ## Larangan
 - Jangan menulis kode aplikasi di skill ini.

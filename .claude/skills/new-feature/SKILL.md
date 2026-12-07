@@ -1,5 +1,5 @@
 ---
-name: fitur-baru
+name: new-feature
 description: Mengerjakan satu fitur bernomor dari build-plan sampai tuntas - rencana, tanya, bangun, uji, laporkan, catat.
 argument-hint: "[nomor fitur, mis. 03]"
 disable-model-invocation: true

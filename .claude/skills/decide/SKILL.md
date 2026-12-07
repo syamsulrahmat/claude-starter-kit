@@ -1,5 +1,5 @@
 ---
-name: keputusan
+name: decide
 description: Menyajikan pilihan teknis kepada pemilik non-developer sebagai Kartu Keputusan - bahasa awam, analogi, satu rekomendasi, dan biaya kalau diganti nanti. Gunakan setiap ada pilihan teknologi, layanan, struktur data, keamanan, atau biaya.
 argument-hint: "[pilihan yang perlu diputuskan]"
 ---

@@ -14,7 +14,7 @@ Panduan langkah demi langkah untuk membangun project bersama Claude, dengan prom
 ## Tahap 1: Ide → Rencana
 
 ```
-/mulai-project [ceritakan ide Anda dalam 1–3 kalimat]
+/start-project [ceritakan ide Anda dalam 1–3 kalimat]
 ```
 
 Claude akan mewawancarai Anda satu topik per giliran: masalah, pengguna, alur, fitur awal, data, dan batasan. Setelah itu Claude merangkum, meminta persetujuan, lalu menulis rencana. Claude juga merekomendasikan teknologi lewat **Kartu Keputusan**.
@@ -36,7 +36,7 @@ Baca semua gambar di context/designs/. Ambil warna, font, jarak, dan sudut membu
 ## Tahap 3: Fondasi (fitur 01)
 
 ```
-/fitur-baru 01
+/new-feature 01
 ```
 
 Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan memberi langkah untuk Anda cek sendiri, misalnya "buka alamat ini, harusnya muncul halaman kosong berwarna X".
@@ -45,14 +45,14 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 
 1. **Satu sesi untuk satu fitur.** Buka sesi baru, lalu ketik:
    ```
-   /mulai-sesi
-   /fitur-baru [nomor]
+   /start-session
+   /new-feature [nomor]
    ```
 2. Kalau Claude berhenti dan bertanya, itu memang disengaja. Jawab pertanyaannya.
 3. **Cek sendiri** hasilnya mengikuti langkah dari Claude. Jangan langsung bilang "ok lanjut".
 4. Tutup sesi dengan:
    ```
-   /tutup-sesi
+   /end-session
    ```
 5. Unggah cadangan ke GitHub: `git push`.
 
@@ -68,17 +68,17 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 
 **Melanjutkan di sesi baru:**
 ```
-/mulai-sesi
+/start-session
 ```
 
 **Ada pilihan teknis yang membingungkan:**
 ```
-/keputusan [jelaskan pilihannya, misalnya: perlu login pengguna atau tidak?]
+/decide [jelaskan pilihannya, misalnya: perlu login pengguna atau tidak?]
 ```
 
 **Tidak paham istilah:**
 ```
-/jelaskan [istilah atau teknologi]
+/explain [istilah atau teknologi]
 ```
 
 **Ada error:**
@@ -114,7 +114,7 @@ Halaman [nama] belum sesuai context/designs/[file]. Sebutkan perbedaannya satu p
 - Mengulang prompt yang sama sampai kebetulan berhasil.
 - Satu sesi panjang untuk banyak fitur. Dokumen di `context/` adalah memorinya, jadi sesi boleh pendek.
 - Menyetujui hasil tanpa mencobanya sendiri.
-- Menutup sesi tanpa `/tutup-sesi`.
+- Menutup sesi tanpa `/end-session`.
 - Memasang library atau layanan tanpa Kartu Keputusan.
 
 ---
@@ -123,8 +123,8 @@ Halaman [nama] belum sesuai context/designs/[file]. Sebutkan perbedaannya satu p
 
 ```
 Tahap 0  buat repo dari template
-Tahap 1  /mulai-project → rencana + teknologi disetujui
+Tahap 1  /start-project → rencana + teknologi disetujui
 Tahap 2  desain → token tampilan
-Tahap 3  /fitur-baru 01 → fondasi dicek
-Tahap 4  ulangi: /mulai-sesi → /fitur-baru N → cek sendiri → /tutup-sesi → git push
+Tahap 3  /new-feature 01 → fondasi dicek
+Tahap 4  ulangi: /start-session → /new-feature N → cek sendiri → /end-session → git push
 ```
