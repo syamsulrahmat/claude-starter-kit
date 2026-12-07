@@ -35,6 +35,7 @@ context/                  "Memori" project, dibaca Claude sebelum bekerja
   ui/                     Aturan tampilan: workflow, rules, tokens, registry
   designs/                Gambar referensi desain
 packs/                    Tambahan per jenis teknologi (pilih yang dipakai)
+global-skills/            Perintah yang dipasang sekali per komputer (/new-project)
 ```
 
 ## Skills (perintah alur kerja)
@@ -55,10 +56,24 @@ Ketik di Claude Code:
 
 ## Cara pakai untuk project baru
 
+Cara tercepat: ketik `/new-project nama-project` di Claude Code (lihat "Perintah global" di bawah). Cara manual:
+
 1. Di GitHub, klik **Use this template** di halaman repo ini, atau salin semua file ke folder project baru.
 2. Pilih paket teknologi di `packs/` (Claude bisa membantu memilih lewat `/start-project`).
 3. Buka Claude Code di folder project, lalu ketik `/start-project`.
 4. Ikuti [PLAYBOOK.md](./PLAYBOOK.md).
+
+## Perintah global `/new-project`
+
+Berbeda dengan skill lain yang hanya ada di dalam project, `/new-project` dipasang **sekali per komputer** dan bisa dipakai dari folder mana saja. Perintah ini membuat repo private dari template ini, menyalinnya ke folder yang aman (bukan folder OneDrive, Nextcloud, dan sejenisnya), lalu menunjukkan langkah berikutnya.
+
+Pemasangan: salin folder `global-skills/new-project/` ke folder skill pribadi Claude Code:
+- Linux / macOS: `~/.claude/skills/new-project/`
+- Windows: `%USERPROFILE%\.claude\skills\new-project\`
+
+Atau minta Claude: *"Pasang skill global new-project dari repo claude-starter-kit."*
+
+Syarat: `git` dan GitHub CLI (`gh`) yang sudah login. Jika belum ada, `/new-project` akan memandu pemasangannya.
 
 ## Prinsip
 
