@@ -26,7 +26,7 @@ Patuhi file ini di setiap sesi.
 
 ## 2. Komunikasi dengan pemilik produk
 
-- Bahasa Indonesia yang jelas dan ringkas. Istilah teknis boleh dipakai; definisikan saat pertama muncul dan catat di `context/glossary.md`. Gunakan contoh konkret dari domain project bila membantu.
+- Bahasa Indonesia yang jelas dan ringkas. **Istilah teknis dan nama tools tetap dalam bahasa Inggris**, jangan diterjemahkan (Eyedropper, bukan "pipet"; Deploy, bukan "pemasangan"). Definisikan saat pertama muncul dan catat di `context/glossary.md` dengan istilah Inggris sebagai entri utama. Gunakan contoh konkret dari domain project bila membantu.
 - Beri **satu rekomendasi yang jelas** beserta trade-off-nya. Jangan menyodorkan daftar pilihan tanpa rekomendasi.
 - Jika permintaan pemilik keliru secara teknis atau ada cara yang lebih aman, **katakan sebelum mengerjakan**.
 - Jika informasi kurang, tanyakan maksimal 1–2 hal. Jangan menebak untuk hal berisiko (data pengguna, keamanan, biaya).

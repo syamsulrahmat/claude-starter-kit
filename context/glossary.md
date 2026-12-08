@@ -4,6 +4,8 @@ Definisi istilah teknis dan istilah domain yang dipakai di project ini, supaya t
 
 Format: **Istilah**: definisi 1–2 kalimat. *Di project ini:* peran atau lokasinya.
 
+Istilah teknis dan nama tools ditulis dalam bahasa Inggris sebagai entri utama. Padanan Indonesia boleh di dalam kurung bila membantu pencarian, mis. **Eyedropper (pipet)**.
+
 ---
 
 _Belum ada entri._
