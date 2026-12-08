@@ -8,7 +8,7 @@ Kit inti berlaku untuk semua project. Setiap paket menambahkan hal-hal khusus un
 | Paket | Cocok untuk | Status |
 | :--- | :--- | :--- |
 | [`web-vite-react`](./web-vite-react/) | Aplikasi web yang berjalan sepenuhnya di browser (tanpa server sendiri). Contoh: ArchViz Studio | Dipakai |
-| [`nextjs-supabase`](./nextjs-supabase/) | Aplikasi web dengan login pengguna dan database | Ringkasan dan rujukan |
+| [`web-fullstack`](./web-fullstack/) | Aplikasi web dengan server sendiri: database, login, atau upload file. Backend dipilih per project (self-host di Unraid untuk aplikasi pribadi) | Ringkasan |
 
 **Cara pakai:** saat `/start-project`, Claude merekomendasikan paket lewat Kartu Keputusan. Setelah disetujui, Claude:
 1. menyalin isi `files/` ke root project,
