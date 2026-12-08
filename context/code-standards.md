@@ -12,7 +12,7 @@ Standar umum untuk semua stack. Paket di `packs/<stack>/` menambahkan aturan spe
 ## Penamaan
 - Nama menjelaskan **maksud**, bukan tipe: `loadRenderPasses`, bukan `handleData2`.
 - Konsisten dengan konvensi paket stack (huruf besar/kecil, nama file).
-- Kode, komentar, dan pesan commit dalam bahasa Inggris. Teks yang dilihat pengguna mengikuti bahasa aplikasi.
+- Kode, komentar, dan pesan commit dalam bahasa Inggris. Teks yang dilihat pengguna mengikuti bahasa aplikasi, tetapi **istilah teknis dan nama tools tetap bahasa Inggris** (mis. Eyedropper, Export, Layer). Kalimat penjelasan, pesan, dan tombol aksi mengikuti bahasa aplikasi.
 
 ## Struktur
 - Satu file, satu tanggung jawab utama. Ratusan baris yang mencampur banyak hal berarti saatnya dipecah.

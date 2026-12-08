@@ -12,6 +12,6 @@ Jelaskan dalam 4 bagian pendek:
 3. **Di project ini**: dipakai atau tidak, untuk apa, dan di bagian mana.
 4. **Perlu Anda pedulikan?**: apakah ada keputusan atau tindakan yang perlu diambil pemilik, atau cukup dipahami saja.
 
-Lalu tambahkan atau perbarui entri di `context/glossary.md` (urutan abjad).
+Lalu tambahkan atau perbarui entri di `context/glossary.md` (urutan abjad). Istilah teknis dan nama tools memakai nama bahasa Inggris sebagai entri utama, jangan diterjemahkan.
 
 Untuk pertanyaan tentang bagian kode: jelaskan **apa yang dilakukannya dan kenapa**, bukan membaca kodenya baris per baris.
