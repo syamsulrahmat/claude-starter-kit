@@ -3,7 +3,8 @@
 Kerangka kerja untuk pengembangan produk bersama **Claude Code** yang terencana, terdokumentasi, dan dapat diaudit.
 
 Kit ini bukan template kode. Isinya **aturan, alur kerja, dan dokumen** yang membuat Claude bekerja sebagai *technical lead* bersama pemilik produk:
-- merencanakan dan mengonfirmasi scope sebelum menulis kode,
+- merencanakan setiap fitur secara tertulis, lengkap dengan acceptance criteria, dan menunggu persetujuan sebelum menulis kode,
+- membuktikan sendiri setiap acceptance criteria dan meminta review dari reviewer independen sebelum menyerahkan hasil,
 - menyajikan setiap keputusan teknis dengan rekomendasi, trade-off, dan biaya,
 - menegakkan standar kode lewat pemeriksaan otomatis,
 - mencatat keputusan dan progres, sehingga setiap sesi melanjutkan dari posisi yang jelas.
@@ -25,6 +26,8 @@ context/                  "Memori" project, dibaca Claude sebelum bekerja
   tech-stack.md           Ringkasan teknologi untuk stakeholder
   architecture.md         Detail teknis untuk Claude
   build-plan.md           [ISI] Daftar fitur bernomor
+  features/               Rencana tertulis per fitur, dengan acceptance criteria dan bukti verifikasi
+  reviews/                Hasil /review (dibuat otomatis)
   progress-tracker.md     Posisi kerja saat ini (diperbarui tiap sesi)
   decisions.md            Kartu Keputusan yang sudah Anda setujui
   glossary.md             Kamus istilah project
@@ -51,6 +54,7 @@ Ketik di Claude Code:
 | `/explain` | Penjelasan ringkas sebuah istilah, teknologi, atau bagian kode |
 | `/debug` | Ada error: Claude mencari akar masalah dulu, tidak menebak-nebak |
 | `/build-ui` | Membuat tampilan: wajib ada referensi desain |
+| `/review` | Reviewer dengan konteks baru mencari bug dan celah keamanan sebelum merge |
 | `/audit` | Memeriksa apakah hasil kerja masih sesuai standar |
 | `/end-session` | Akhir sesi: memperbarui progres, keputusan, dan pelajaran |
 
@@ -77,8 +81,8 @@ Syarat: `git` dan GitHub CLI (`gh`) yang sudah login. Jika belum ada, `/new-proj
 
 ## Prinsip
 
-1. **Rencana sebelum kode.** Claude menulis rencana dan bertanya dulu, baru membangun.
-2. **Satu fitur sampai tuntas.** Selesai berarti sudah dicek oleh Anda sendiri, bukan sekadar klaim AI.
+1. **Rencana sebelum kode.** Claude menulis rencana fitur sebagai file, lengkap dengan acceptance criteria, lalu menunggu persetujuan Anda sebelum membangun.
+2. **Satu fitur sampai tuntas.** Selesai berarti sudah dibuktikan oleh Claude, sudah di-review, dan sudah dicek oleh Anda sendiri, bukan sekadar klaim AI.
 3. **Anda memegang keputusan produk; Claude menjelaskan keputusan teknis.**
 4. **Semua tercatat.** Progres, keputusan, istilah, dan pelajaran disimpan di `context/`.
 5. **Pemeriksaan otomatis.** Mesin yang menegakkan aturan, bukan hanya tulisan.
