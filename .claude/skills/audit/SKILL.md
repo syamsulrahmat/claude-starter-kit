@@ -3,6 +3,8 @@ name: audit
 description: Memeriksa perubahan terbaru terhadap CLAUDE.md, code-standards, testing, gerbang UI, dan keputusan yang tercatat - untuk menangkap pattern drift. Gunakan saat hasil kerja terasa melenceng, sebelum merge, atau secara berkala.
 ---
 
+Fokus `/audit` adalah kepatuhan pada aturan project. Untuk mencari bug dan celah keamanan dengan reviewer independen, pakai `/review`.
+
 1. Baca ulang `CLAUDE.md`, `context/code-standards.md`, `context/testing.md`, `context/ui/rules.md`, `context/decisions.md`, dan aturan di `packs/<stack>/`.
 2. Lihat perubahan yang diaudit: perubahan yang belum di-commit, atau `git diff main...HEAD` di branch fitur.
 3. Jalankan semua pemeriksaan otomatis.

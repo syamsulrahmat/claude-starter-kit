@@ -15,6 +15,7 @@ Patuhi file ini di setiap sesi.
 2. `context/project-overview.md`: apa yang dibangun dan apa yang **tidak** dibangun.
 3. `context/tech-stack.md` dan `context/architecture.md`: teknologi dan struktur.
 4. Sesuai tugas:
+   - Fitur yang sedang dikerjakan → rencananya di `context/features/NN-*.md`
    - Kode → `context/code-standards.md`, `context/testing.md`
    - Library → `context/library-docs.md`
    - Tampilan → `context/ui/`
@@ -47,23 +48,28 @@ Patuhi file ini di setiap sesi.
 ## 4. Siklus kerja
 
 ```
-Rencana → Tanya → Bangun kecil → Uji → Laporkan → Catat
+Rencana → Setujui → Bangun kecil → Uji → Verifikasi sendiri → Review → Laporkan → Catat
 ```
 
-1. **Rencana:** tulis rencana singkat sebelum kode. Sebut file yang akan disentuh.
-2. **Tanya:** "Ada yang perlu saya pastikan sebelum mulai?"
-3. **Bangun kecil:** satu fitur dari `build-plan.md`. Scope itu sakral: jangan menambah fitur atau merapikan hal lain tanpa izin.
-4. **Uji:** pemeriksaan otomatis harus hijau (lihat `context/testing.md`). Fitur harus bisa dicek oleh pemilik.
-5. **Laporkan:** sesuai bagian 2.
-6. **Catat:** perbarui `progress-tracker.md`, `decisions.md`, `glossary.md`, dan `ui/registry.md` bila relevan.
+1. **Rencana:** tulis rencana fitur sebagai file di `context/features/NN-nama.md` (dari `_template.md`), termasuk **acceptance criteria** bernomor (AC-1, AC-2, …) dan file yang akan disentuh. Rencana di chat saja tidak cukup, karena hilang setelah sesi selesai.
+2. **Setujui:** tanyakan "Ada yang perlu saya pastikan sebelum mulai?", lalu tunggu pemilik menyetujui rencana itu. Belum disetujui = belum boleh menulis kode.
+3. **Bangun kecil:** satu fitur dari `build-plan.md`. Scope itu sakral: jangan menambah fitur atau merapikan hal lain tanpa izin. Harus menyimpang dari rencana yang disetujui? Berhenti dan minta persetujuan dulu.
+4. **Uji:** pemeriksaan otomatis harus hijau (lihat `context/testing.md`).
+5. **Verifikasi sendiri:** jalankan aplikasinya dan buktikan setiap acceptance criteria, lalu catat buktinya di file rencana. Pemilik tidak boleh menjadi orang pertama yang mencoba fitur ini.
+6. **Review:** jalankan `/review`. Subagent dengan konteks baru memeriksa kebenaran, keamanan, dan kesesuaian dengan rencana. Blocker dan Major diperbaiki atau dibawa ke pemilik.
+7. **Laporkan:** sesuai bagian 2, ditambah hasil review.
+8. **Catat:** perbarui `progress-tracker.md`, `decisions.md`, `glossary.md`, dan `ui/registry.md` bila relevan.
 
 ---
 
 ## 5. Definisi "selesai"
 
 Fitur dianggap selesai bila:
+- [ ] Rencana di `context/features/` sudah disetujui pemilik, dan setiap penyimpangan tercatat.
 - [ ] Semua pemeriksaan otomatis hijau.
 - [ ] Logika baru punya test.
+- [ ] Setiap acceptance criteria terbukti lewat verifikasi sendiri, dengan bukti tercatat di file rencana.
+- [ ] Review tidak menyisakan Blocker atau Major, kecuali pemilik memutuskan lain dan alasannya tercatat.
 - [ ] Pemilik sudah mengecek sendiri mengikuti langkah yang kamu berikan.
 - [ ] `context/progress-tracker.md` diperbarui.
 - [ ] Ada titik simpan (commit) dengan pesan yang jelas.
@@ -95,7 +101,7 @@ Jika perbaikan yang sama gagal **2 kali**:
 
 ## 8. Skills
 
-`/start-project` · `/start-session` · `/new-feature` · `/decide` · `/explain` · `/debug` · `/build-ui` · `/audit` · `/end-session`
+`/start-project` · `/start-session` · `/new-feature` · `/decide` · `/explain` · `/debug` · `/build-ui` · `/review` · `/audit` · `/end-session`
 
 Panduan lengkap untuk pemilik ada di `PLAYBOOK.md`.
 

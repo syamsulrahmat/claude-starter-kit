@@ -48,16 +48,25 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
    /start-session
    /new-feature [nomor]
    ```
-2. Kalau Claude berhenti dan bertanya, itu memang disengaja. Jawab pertanyaannya.
-3. **Verifikasi** hasilnya mengikuti langkah dari Claude sebelum menyetujui.
-4. Tutup sesi dengan:
+2. **Baca rencananya.** Claude menulis rencana fitur di `context/features/NN-nama.md`, lalu berhenti dan meminta persetujuan. Bagian terpenting untuk Anda:
+   - **Di luar scope**: apa yang sengaja belum dikerjakan.
+   - **Acceptance criteria** (AC-1, AC-2, …): daftar perilaku yang harus terbukti. Ini kontraknya. Kalau ada yang kurang, salah, atau berlebihan, koreksi sekarang, karena mengubahnya di atas kertas jauh lebih murah.
+   - **Asumsi**: tebakan Claude yang perlu Anda luruskan.
+
+   Balas "setuju", atau minta perubahan.
+3. Kalau Claude berhenti dan bertanya di tengah jalan, itu memang disengaja. Jawab pertanyaannya.
+4. Sebelum melapor, Claude **mencoba sendiri** setiap AC dan menjalankan **review** oleh reviewer dengan konteks baru. Laporan yang Anda terima berisi hasil review dan langkah cek per AC.
+5. **Verifikasi** hasilnya mengikuti langkah dari Claude sebelum menyetujui.
+6. Tutup sesi dengan:
    ```
    /end-session
    ```
-5. Unggah cadangan ke GitHub: `git push`.
+7. Unggah cadangan ke GitHub: `git push`.
 
 **Checklist per fitur:**
+- [ ] Anda sudah menyetujui rencana fitur (termasuk acceptance criteria)
 - [ ] Pemeriksaan otomatis hijau
+- [ ] Claude sudah membuktikan setiap AC, dan review tidak menyisakan Blocker atau Major
 - [ ] Anda sudah mencoba sendiri dan hasilnya sesuai
 - [ ] Progres tercatat
 - [ ] Titik simpan (commit) dibuat
@@ -91,6 +100,12 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 /audit
 ```
 
+**Ingin pemeriksaan kedua sebelum merge (bug dan keamanan):**
+```
+/review
+```
+Reviewer dengan konteks baru memeriksa perubahan di branch ini, lalu menulis temuan berperingkat: 🔴 Blocker (wajib diperbaiki), 🟠 Major (sebaiknya diperbaiki), 🟡 Minor, ⚪ Nit. Kode tidak diubah tanpa persetujuan Anda.
+
 **Mau menambah library atau layanan baru:**
 ```
 Saya ingin memakai [nama] untuk [kebutuhan]. Sebelum memasang: jelaskan singkat apa itu, cek versi terbaru dan dokumentasi resminya, sebutkan biaya dan risikonya, lalu buat Kartu Keputusan. Setelah saya setuju dan selesai dipasang, catat di context/library-docs.md.
@@ -114,6 +129,7 @@ Halaman [nama] belum sesuai context/designs/[file]. Sebutkan perbedaannya satu p
 - Mengulang perbaikan tanpa diagnosis. Ikuti aturan eskalasi `/debug`.
 - Satu sesi panjang untuk banyak fitur. Dokumen di `context/` adalah memorinya, jadi sesi boleh pendek.
 - Menyetujui hasil tanpa mencobanya sendiri.
+- Menyetujui rencana fitur tanpa membaca acceptance criteria-nya.
 - Menutup sesi tanpa `/end-session`.
 - Memasang library atau layanan tanpa Kartu Keputusan.
 
@@ -126,5 +142,5 @@ Tahap 0  buat repo dari template
 Tahap 1  /start-project → rencana + teknologi disetujui
 Tahap 2  desain → token tampilan
 Tahap 3  /new-feature 01 → fondasi dicek
-Tahap 4  ulangi: /start-session → /new-feature N → cek sendiri → /end-session → git push
+Tahap 4  ulangi: /start-session → /new-feature N → setujui rencana → cek sendiri → /end-session → git push
 ```

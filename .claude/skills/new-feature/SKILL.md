@@ -1,6 +1,6 @@
 ---
 name: new-feature
-description: Mengerjakan satu fitur bernomor dari build-plan sampai tuntas - rencana, tanya, bangun, uji, laporkan, catat.
+description: Mengerjakan satu fitur bernomor dari build-plan sampai tuntas - rencana tertulis dengan acceptance criteria, persetujuan pemilik, bangun, uji, verifikasi sendiri, review, laporkan, catat.
 argument-hint: "[nomor fitur, mis. 03]"
 disable-model-invocation: true
 ---
@@ -8,15 +8,24 @@ disable-model-invocation: true
 Fitur: $ARGUMENTS (kosong = ambil "Berikutnya" dari `context/progress-tracker.md`).
 
 1. **Konteks:** baca `progress-tracker.md`, definisi fitur di `build-plan.md`, `architecture.md`, `code-standards.md`, `testing.md`, dan file `packs/` yang relevan. Definisi fitur itu **batas kerjamu**.
+   - Sudah ada `context/features/NN-*.md` untuk fitur ini? Baca, lalu lanjutkan dari **Status**-nya. Jangan menulis rencana baru.
 2. **Branch:** pastikan ada di `feature/<nomor>-<nama-singkat>`.
-3. **Rencana** (tunjukkan ke pemilik, maksimal 10 baris): apa yang dibangun, file yang disentuh, cara cek, dan risiko. Ada keputusan teknis besar? Buat Kartu Keputusan dulu.
-4. **Tanya:** "Ada yang perlu saya pastikan sebelum mulai?" Tunggu jawaban.
+3. **Rencana tertulis:** salin `context/features/_template.md` menjadi `context/features/NN-nama-singkat.md`, lalu isi semua bagian sampai **Rencana uji**. Status: `Rencana`.
+   - Acceptance criteria (AC) diturunkan dari definisi fitur di build-plan. Bernomor, dan masing-masing bisa dibuktikan ya atau tidak. Tidak menambah perilaku di luar definisi fitur.
+   - Ada keputusan teknis besar? Buat Kartu Keputusan (`/decide`) dulu, lalu tulis nomornya di rencana.
+4. **Minta persetujuan:** sampaikan ringkasan maksimal 10 baris (tujuan, daftar AC, file utama, risiko) beserta path file rencana. Tanyakan: "Ada yang perlu saya pastikan sebelum mulai?" Tunggu pemilik menyetujui, lalu ubah Status menjadi `Disetujui` dan isi tanggalnya. **Belum disetujui = belum boleh menulis kode.**
 5. **Bangun** bertahap:
    - Fitur menyentuh tampilan → jalankan gerbang `build-ui`.
-   - Logika → tulis test.
+   - Logika → tulis test untuk setiap AC yang berupa logika, dan catat namanya di tabel Rencana uji.
    - Butuh library baru → Kartu Keputusan.
-6. **Uji:** jalankan semua pemeriksaan otomatis (format, lint, test, build) sampai hijau. Gagal 2 kali dengan cara yang sama → ikuti aturan eskalasi (`/debug`).
-7. **Laporkan:** apa yang berubah (ringkas, bebas jargon), **langkah cek untuk pemilik** (konkret: buka apa, klik apa, harus terlihat apa), dan apa yang belum.
-8. Setelah pemilik mengonfirmasi: commit (Conventional Commit), perbarui `progress-tracker.md`, `ui/registry.md`, dan `glossary.md`.
+   - Ternyata harus menyimpang dari rencana (file lain, perilaku lain, AC berubah)? Berhenti, jelaskan ke pemilik, tunggu persetujuan, lalu catat di **Perubahan dari rencana**.
+6. **Uji:** jalankan semua pemeriksaan otomatis (format, lint, test, build) sampai hijau. Gagal 2 kali dengan cara yang sama → ikuti aturan eskalasi (`/debug`). Tulis hasilnya di **Hasil → Pemeriksaan otomatis**.
+7. **Verifikasi sendiri:** jalankan aplikasinya seperti pemilik akan memakainya, lalu buktikan setiap AC satu per satu.
+   - Tampilan: buka di browser (atau browser headless, mis. Playwright, bila tersedia), ambil screenshot di lebar desktop dan mobile, dan periksa keadaan memuat, kosong, dan error.
+   - Logika, script, atau API: jalankan dengan input nyata, termasuk input yang salah.
+   - Isi tabel **Verifikasi sendiri** dengan bukti yang sebenarnya. AC gagal → perbaiki, lalu ulangi langkah 6. AC yang memang tidak bisa kamu coba (perangkat khusus, akun pemilik) → tandai `Perlu pemilik` beserta alasannya. **Jangan menulis ✅ tanpa benar-benar mencobanya.**
+8. **Review:** jalankan skill `review`. Blocker dan Major yang masih di dalam scope fitur → perbaiki, lalu ulangi langkah 6–7 untuk bagian yang tersentuh. Temuan di luar scope atau yang butuh keputusan → bawa ke pemilik, jangan diperbaiki diam-diam. Isi **Hasil → Review**, lalu ubah Status menjadi `Dibangun`.
+9. **Laporkan:** apa yang berubah (ringkas, bebas jargon), **langkah cek untuk pemilik** dari tabel Rencana uji (rujuk nomor AC; konkret: buka apa, klik apa, harus terlihat apa), hasil review dalam satu kalimat beserta temuan yang tersisa, dan apa yang belum selesai.
+10. Setelah pemilik mengonfirmasi: ubah Status menjadi `Selesai`, commit (Conventional Commit, termasuk file rencana dan file review), lalu perbarui `progress-tracker.md`, `ui/registry.md`, dan `glossary.md`.
 
 Jangan menyentuh fitur berikutnya sebelum fitur ini tuntas.

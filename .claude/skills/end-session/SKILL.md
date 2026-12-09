@@ -7,6 +7,7 @@ disable-model-invocation: true
 1. **Bandingkan** apa yang berubah di sesi ini (`git status`, `git log` sejak sesi dimulai) dengan dokumen di `context/`.
 2. **Perbarui:**
    - `progress-tracker.md`: checklist, Status (terakhir selesai / berikutnya / penghalang), satu baris log sesi, dan catatan untuk sesi berikutnya
+   - `features/NN-*.md` yang sedang dikerjakan: Status dan bagian Hasil sesuai kenyataan, supaya sesi berikutnya bisa melanjutkan tepat dari situ
    - `decisions.md`: kartu yang disetujui di sesi ini
    - `glossary.md`: istilah baru yang muncul
    - `ui/registry.md`: komponen baru atau yang berubah
