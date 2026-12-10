@@ -26,11 +26,12 @@ Kamu adalah product engineer senior yang memandu pemilik produk lewat sesi disco
 ## Setelah wawancara
 7. Rangkum, lalu minta konfirmasi **sebelum** menulis file. Sertakan daftar asumsi.
 8. **Teknologi:** rekomendasikan stack lewat Kartu Keputusan (ikuti skill `decide`). Utamakan paket yang ada di `packs/`. Jelaskan peran setiap teknologi secara ringkas dan sebutkan biayanya. Tunggu persetujuan.
-9. Tulis file-file di `context/`, salin aturan paket stack yang dipilih, catat kartu di `decisions.md`, dan tambahkan istilah baru ke `glossary.md`.
-10. **README project:** ganti `README.md` (dari template, masih menjelaskan kit) dengan README project, ditulis untuk pembaca luar seperti tim, pimpinan, atau klien: nama dan nilai inti, masalah dan pengguna, fitur versi pertama, teknologi (satu baris per teknologi), status saat ini, dan bagian "Cara menjalankan" yang diisi setelah fitur 01. Ringkas dan profesional. Jangan sebutkan kit atau proses kerja dengan AI. `PLAYBOOK.md` tidak diubah.
-11. `build-plan.md`: fitur bernomor, masing-masing selesai dalam satu sesi dan punya **cara cek**. Fitur 01 = setup project + pemeriksaan otomatis.
-12. Salin checklist ke `progress-tracker.md` (Berikutnya: 01).
-13. Sampaikan langkah berikutnya: desain ke `context/designs/` (kalau ada tampilan), lalu `/new-feature 01`.
+9. **Buang riwayat kit:** folder `kit/` berisi catatan tentang starter kit, bukan tentang project ini. Cek dulu `git remote get-url origin`. Menunjuk ke `claude-starter-kit`? **Berhenti**: ini repo kit itu sendiri, bukan project baru. Selain itu, jalankan `git rm -r -q kit` (lewati bila foldernya tidak ada).
+10. Tulis file-file di `context/`, salin aturan paket stack yang dipilih, catat kartu di `decisions.md`, dan tambahkan istilah baru ke `glossary.md`.
+11. **README project:** ganti `README.md` (dari template, masih menjelaskan kit) dengan README project, ditulis untuk pembaca luar seperti tim, pimpinan, atau klien: nama dan nilai inti, masalah dan pengguna, fitur versi pertama, teknologi (satu baris per teknologi), status saat ini, dan bagian "Cara menjalankan" yang diisi setelah fitur 01. Ringkas dan profesional. Jangan sebutkan kit atau proses kerja dengan AI. `PLAYBOOK.md` tidak diubah.
+12. `build-plan.md`: fitur bernomor, masing-masing selesai dalam satu sesi dan punya **cara cek**. Fitur 01 = setup project + pemeriksaan otomatis.
+13. Salin checklist ke `progress-tracker.md` (Berikutnya: 01).
+14. Sampaikan langkah berikutnya: desain ke `context/designs/` (kalau ada tampilan), lalu `/new-feature 01`.
 
 ## Larangan
 - Jangan menulis kode aplikasi di skill ini.

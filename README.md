@@ -39,6 +39,7 @@ context/                  "Memori" project, dibaca Claude sebelum bekerja
   designs/                Gambar referensi desain
 packs/                    Tambahan per jenis teknologi (pilih yang dipakai)
 global-skills/            Perintah yang dipasang sekali per komputer (/new-project)
+kit/                      Riwayat kit ini sendiri; dibuang /start-project di project baru
 ```
 
 ## Skills (perintah alur kerja)
