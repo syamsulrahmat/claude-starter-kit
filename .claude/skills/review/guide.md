@@ -86,6 +86,11 @@ Tulis ke path yang diberikan:
 ## Ringkasan
 <2–4 kalimat: apa yang dilakukan perubahan ini, kualitas secara umum, masalah utamanya.>
 
+## Temuan putaran sebelumnya
+| Temuan | Status | Bukti |
+| :--- | :--- | :--- |
+| <tingkat dan judul> | <Beres / Belum beres / Ditolak / Diputuskan pemilik> | <file:baris, atau cara memeriksanya> |
+
 ## Blocker
 ### 🔴 <judul singkat>, `path/file.ts:42`
 **Masalah:** <apa yang salah>
@@ -110,7 +115,7 @@ Tulis ke path yang diberikan:
 <apa yang sudah teruji, logika atau AC mana yang belum>
 ```
 
-Hapus bagian tingkat yang kosong. Jangan menulis judul "Blocker" tanpa isi.
+Hapus bagian **Temuan putaran sebelumnya** di putaran 1. Hapus juga bagian tingkat yang kosong. Jangan menulis judul "Blocker" tanpa isi.
 
 ## Ringkasan yang dikirim balik
 

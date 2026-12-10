@@ -24,7 +24,7 @@ Penulis kode bukan reviewer terbaik untuk kodenya sendiri. Karena itu review dij
    - `.claude/skills/review/guide.md` (wajib dibaca penuh oleh reviewer)
    - rencana fitur bila ada: `context/features/<nomor>-*.md`, dengan nomor dari argumen atau dari nama branch `feature/<nomor>-*`. Acceptance criteria dan daftar file di sana adalah kontraknya
    - `CLAUDE.md`, `context/code-standards.md`, `context/testing.md`, `context/decisions.md`, dan aturan di `packs/<stack>/`
-3. **File temuan:** `context/reviews/<target>-<YYYY-MM-DD>-r<N>.md`. `<target>` adalah nama branch (`/` diganti `-`), `pr-2`, atau `A-B`. `N` mulai dari 1 dan naik di setiap putaran. **Jangan menimpa file yang sudah ada.** Di repo starter kit sendiri (ada folder `kit/`), tulis ke `kit/reviews/`.
+3. **File temuan:** `context/reviews/<target>-<YYYY-MM-DD>-r<N>.md`. `<target>` adalah nama branch (`/` diganti `-`), `pr-2`, atau `A-B`. `N` mulai dari 1 dan naik di setiap putaran. Target pindah dari `pr-2` atau `A-B` ke branch perbaikannya? `N` **melanjutkan**, tidak mulai lagi dari 1. **Jangan menimpa file yang sudah ada.** Di repo starter kit sendiri (`kit/README.md` berjudul "Riwayat kit"), tulis ke `kit/reviews/`.
 4. **Jalankan reviewer.** Catat dulu sidik jari repo: `bash .claude/skills/review/snapshot.sh <path file temuan putaran ini>`. Lalu jalankan subagent baru (tipe umum, bukan fork, karena fork membawa konteks sesi ini) dengan instruksi:
    - baca `guide.md` penuh, lalu bahan lain sesuai kebutuhan;
    - periksa cakupan dari langkah 1: perintah diff **dan** daftar file baru. Untuk `PR` dan `A..B`, baca isi file dengan `git show <SHA>:<path>` (untuk `A..B`, SHA-nya adalah `B`), karena file di folder kerja bisa berbeda;

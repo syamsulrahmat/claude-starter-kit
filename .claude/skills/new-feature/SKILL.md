@@ -11,7 +11,8 @@ Fitur: $ARGUMENTS (kosong = ambil "Berikutnya" dari `context/progress-tracker.md
    - Sudah ada `context/features/NN-*.md` untuk fitur ini? Baca, lalu lanjutkan dari **Status**-nya. Jangan menulis rencana baru.
 2. **Branch:** kerjakan di `feature/<nomor>-<nama-singkat>`.
    - Branch-nya belum ada → buat dari `main` terbaru: `git switch main`, `git pull --ff-only` (lewati bila belum ada remote), lalu `git switch -c feature/...`. Jangan membuatnya dari branch fitur lain.
-   - Ada perubahan yang belum di-commit, PR fitur sebelumnya belum di-merge, atau `pull` gagal → berhenti dan laporkan ke pemilik.
+   - Branch-nya sudah ada → pindah ke sana dan lanjutkan. Perubahan yang belum di-commit di branch itu adalah pekerjaan yang sedang berjalan, bukan alasan berhenti.
+   - Saat akan membuat branch baru: ada perubahan yang belum di-commit, PR fitur sebelumnya belum di-merge, atau `pull` gagal → berhenti, jelaskan penyebabnya tanpa jargon, dan usulkan **satu** jalan keluar. Misalnya, dokumen hasil `/start-project` atau tahap desain yang belum disimpan → usulkan commit dan push ke `main`.
 3. **Rencana tertulis:** salin `context/features/_template.md` menjadi `context/features/NN-nama-singkat.md`, lalu isi semua bagian sampai **Rencana uji**. Status: `Rencana`.
    - Acceptance criteria (AC) diturunkan dari definisi fitur di build-plan. Bernomor, dan masing-masing bisa dibuktikan ya atau tidak. Tidak menambah perilaku di luar definisi fitur.
    - Ada keputusan teknis besar? Buat Kartu Keputusan (`/decide`) dulu, lalu tulis nomornya di rencana. Pemilik memilih "lanjut dulu"? Catat sebagai kartu berstatus `Asumsi`, **kecuali menyangkut data pengguna, keamanan, atau biaya**: untuk itu tunggu keputusannya (aturan: `context/decisions.md` bagian **Status Asumsi**).

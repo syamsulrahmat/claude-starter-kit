@@ -35,7 +35,8 @@ Cek `git remote get-url origin`. Repo-nya persis `syamsulrahmat/claude-starter-k
 11. **README project:** ganti `README.md` (dari template, masih menjelaskan kit) dengan README project, ditulis untuk pembaca luar seperti tim, pimpinan, atau klien: nama dan nilai inti, masalah dan pengguna, fitur versi pertama, teknologi (satu baris per teknologi), status saat ini, dan bagian "Cara menjalankan" yang diisi setelah fitur 01. Ringkas dan profesional. Jangan sebutkan kit atau proses kerja dengan AI. `PLAYBOOK.md` tidak diubah.
 12. `build-plan.md`: fitur bernomor, masing-masing selesai dalam satu sesi dan punya **cara cek**. Fitur 01 = setup project + pemeriksaan otomatis.
 13. Salin checklist ke `progress-tracker.md` (Berikutnya: 01).
-14. Sampaikan langkah berikutnya: desain ke `context/designs/` (kalau ada tampilan), lalu `/new-feature 01`.
+14. **Simpan:** tunjukkan daftar file yang berubah, lalu minta persetujuan pemilik untuk commit dan push ke `main` (hanya dokumen, jadi tidak perlu PR). Keduanya perlu: `/new-feature` berhenti bila ada perubahan yang belum di-commit, dan commit yang tidak di-push bisa membuat `main` gagal diperbarui setelah fitur pertama di-merge. Belum ada git atau remote? Katakan itu, dan tawarkan menyiapkannya dulu.
+15. Sampaikan langkah berikutnya: desain ke `context/designs/` (kalau ada tampilan), lalu `/new-feature 01`.
 
 ## Larangan
 - Jangan menulis kode aplikasi di skill ini.

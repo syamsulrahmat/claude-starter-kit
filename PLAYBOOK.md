@@ -24,13 +24,14 @@ Claude akan mewawancarai Anda satu topik per giliran: masalah, pengguna, alur, f
 - [ ] `context/build-plan.md` berisi fitur bernomor (01, 02, …)
 - [ ] `context/tech-stack.md` terisi, dan Anda paham kenapa setiap teknologi dipilih
 - [ ] Anda sudah membaca ulang semuanya dan setuju
+- [ ] Hasilnya sudah di-commit dan di-push ke `main` (Claude meminta persetujuan Anda di akhir `/start-project`)
 
 ## Tahap 2: Desain (kalau ada tampilan)
 
 Taruh gambar referensi di `context/designs/` (screenshot, export Figma, atau desain dari Claude Design), lalu:
 
 ```
-Baca semua gambar di context/designs/. Ambil warna, font, jarak, dan sudut membulat yang berulang, lalu isi context/ui/tokens.md dan context/ui/rules.md. Tunjukkan dulu ke saya sebelum menyimpan, dan tandai nilai yang kamu ragukan.
+Baca semua gambar di context/designs/. Ambil warna, font, jarak, dan sudut membulat yang berulang, lalu isi context/ui/tokens.md dan context/ui/rules.md. Tunjukkan dulu ke saya sebelum menyimpan, dan tandai nilai yang kamu ragukan. Setelah saya setuju, commit dan push ke main.
 ```
 
 ## Tahap 3: Fondasi (fitur 01)
