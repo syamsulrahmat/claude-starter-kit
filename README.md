@@ -29,7 +29,7 @@ context/                  "Memori" project, dibaca Claude sebelum bekerja
   features/               Rencana tertulis per fitur, dengan acceptance criteria dan bukti verifikasi
   reviews/                Hasil /review (dibuat otomatis)
   progress-tracker.md     Posisi kerja saat ini (diperbarui tiap sesi)
-  decisions.md            Kartu Keputusan yang sudah Anda setujui
+  decisions.md            Kartu Keputusan: yang disetujui dan yang masih Asumsi
   glossary.md             Kamus istilah project
   code-standards.md       Standar kode (untuk Claude)
   testing.md              Definisi "selesai" dan cara menguji

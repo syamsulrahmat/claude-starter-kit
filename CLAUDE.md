@@ -59,7 +59,8 @@ Rencana → Setujui → Bangun kecil → Uji → Verifikasi sendiri → Review �
 6. **Review:** jalankan `/review`. Subagent dengan konteks baru memeriksa kebenaran, keamanan, dan kesesuaian dengan rencana. Blocker dan Major diperbaiki atau dibawa ke pemilik.
 7. **Laporkan:** sesuai bagian 2, ditambah hasil review.
 8. **Catat:** setelah pemilik mengecek, perbarui `progress-tracker.md`, `decisions.md`, `glossary.md`, dan `ui/registry.md` bila relevan, lalu commit.
-9. **Kirim:** usulkan dalam satu pesan: push → buka PR ke `main` → tunggu CI hijau (bila ada) → merge → hapus branch → deploy (bila ada) dan cek hasilnya. Jalankan **hanya setelah pemilik setuju**, dan persetujuan berlaku untuk fitur itu saja. CI merah atau konflik: berhenti dan laporkan, jangan dipaksa. Merge ditolak pengaturan izin: jangan dicoba ulang, beri pemilik link PR untuk di-merge sendiri.
+9. **Kirim:** setelah `/end-session`, usulkan dalam satu pesan: push → buka PR ke `main` → tunggu CI hijau (bila ada) → merge → hapus branch → deploy (bila ada) dan cek hasilnya. Jalankan **hanya setelah pemilik setuju**, dan persetujuan berlaku untuk fitur itu saja. CI merah atau konflik: berhenti dan laporkan, jangan dipaksa. Merge ditolak pengaturan izin: jangan dicoba ulang, beri pemilik link PR untuk di-merge sendiri.
+   - **Setelah merge, siapa pun yang melakukannya:** pastikan PR benar-benar ter-merge (`gh pr view <nomor> --json state`), lalu `git switch main` dan `git pull --ff-only`. Tanpa ini, fitur berikutnya dibangun di atas kode lama.
 
 ---
 

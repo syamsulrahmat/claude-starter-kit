@@ -62,7 +62,7 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
    /end-session
    ```
    Jalankan ini **sebelum** merge, supaya catatannya ikut masuk ke PR yang sama.
-7. **Kirim.** Claude mengusulkan urutan push → PR → merge → deploy, lalu menjalankannya setelah Anda setuju. Kalau Claude tidak diizinkan melakukan merge, Anda akan diberi link PR: klik **Merge pull request**, lalu **Delete branch**, lalu kabari Claude.
+7. **Kirim.** Claude mengusulkan urutan push → PR → merge → deploy, lalu menjalankannya setelah Anda setuju. Kalau Claude tidak diizinkan melakukan merge, Anda akan diberi link PR: klik **Merge pull request**, lalu **Delete branch**, lalu balas "sudah di-merge". Jangan lewati kabar ini: Claude perlu mengambil versi terbaru dari GitHub sebelum fitur berikutnya dimulai.
 
 **Kapan membuka sesi baru:** semua status tersimpan di file, jadi sesi baru tidak kehilangan apa pun. Percakapan yang panjang justru membuat Claude lebih mudah lupa aturan dan lebih boros kuota. Jalankan `/end-session`, lalu buka sesi baru:
 - setiap pindah ke fitur lain;

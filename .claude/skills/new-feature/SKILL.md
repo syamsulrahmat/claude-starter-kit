@@ -9,10 +9,12 @@ Fitur: $ARGUMENTS (kosong = ambil "Berikutnya" dari `context/progress-tracker.md
 
 1. **Konteks:** baca `progress-tracker.md`, definisi fitur di `build-plan.md`, `architecture.md`, `code-standards.md`, `testing.md`, dan file `packs/` yang relevan. Definisi fitur itu **batas kerjamu**.
    - Sudah ada `context/features/NN-*.md` untuk fitur ini? Baca, lalu lanjutkan dari **Status**-nya. Jangan menulis rencana baru.
-2. **Branch:** pastikan ada di `feature/<nomor>-<nama-singkat>`.
+2. **Branch:** kerjakan di `feature/<nomor>-<nama-singkat>`.
+   - Branch-nya belum ada → buat dari `main` terbaru: `git switch main`, `git pull --ff-only` (lewati bila belum ada remote), lalu `git switch -c feature/...`. Jangan membuatnya dari branch fitur lain.
+   - Ada perubahan yang belum di-commit, PR fitur sebelumnya belum di-merge, atau `pull` gagal → berhenti dan laporkan ke pemilik.
 3. **Rencana tertulis:** salin `context/features/_template.md` menjadi `context/features/NN-nama-singkat.md`, lalu isi semua bagian sampai **Rencana uji**. Status: `Rencana`.
    - Acceptance criteria (AC) diturunkan dari definisi fitur di build-plan. Bernomor, dan masing-masing bisa dibuktikan ya atau tidak. Tidak menambah perilaku di luar definisi fitur.
-   - Ada keputusan teknis besar? Buat Kartu Keputusan (`/decide`) dulu, lalu tulis nomornya di rencana. Pemilik memilih "lanjut dulu"? Catat sebagai kartu berstatus `Asumsi`.
+   - Ada keputusan teknis besar? Buat Kartu Keputusan (`/decide`) dulu, lalu tulis nomornya di rencana. Pemilik memilih "lanjut dulu"? Catat sebagai kartu berstatus `Asumsi`, **kecuali menyangkut data pengguna, keamanan, atau biaya**: untuk itu tunggu keputusannya (aturan: `context/decisions.md` bagian **Status Asumsi**).
 4. **Minta persetujuan:** sampaikan ringkasan maksimal 10 baris (tujuan, daftar AC, file utama, risiko) beserta path file rencana. Tanyakan: "Ada yang perlu saya pastikan sebelum mulai?" Tunggu pemilik menyetujui, lalu ubah Status menjadi `Disetujui` dan isi tanggalnya. **Belum disetujui = belum boleh menulis kode.**
 5. **Bangun** bertahap:
    - Fitur menyentuh tampilan → jalankan gerbang `build-ui`.

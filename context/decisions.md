@@ -1,6 +1,6 @@
 # Keputusan
 
-Setiap keputusan penting dicatat sebagai **Kartu Keputusan** setelah pemilik menyetujuinya. Yang terbaru di atas. Kartu tidak dihapus: jika keputusan berubah, buat kartu baru yang menyebut kartu lama.
+Setiap keputusan penting dicatat sebagai **Kartu Keputusan** setelah pemilik menyetujuinya, atau dengan status **Asumsi** bila belum diputuskan. Yang terbaru di atas. Kartu tidak dihapus: jika keputusan berubah, buat kartu baru yang menyebut kartu lama.
 
 ## Format Kartu Keputusan
 
