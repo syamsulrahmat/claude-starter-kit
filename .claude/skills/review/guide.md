@@ -78,7 +78,8 @@ Tulis ke path yang diberikan:
 ```markdown
 # Review: <branch>, <YYYY-MM-DD>
 
-**Cakupan:** <N> file, <branch terhadap main | belum di-commit>
+**Cakupan:** <N> file (<n> di antaranya baru dan belum di-commit), <branch terhadap main | PR N | A..B>
+**Putaran:** <N>
 **Rencana fitur:** <path, atau "tidak ada">
 **Verdict:** <Approve | Approve with nits | Changes requested | Blocked>
 
@@ -130,4 +131,4 @@ KEKUATAN: <satu atau dua hal>
 
 ---
 
-_Rubrik, skala tingkat, dan format ini diadaptasi dari `skills/check/review-guide.md` di [jsmastery-pro/skills](https://github.com/jsmastery-pro/skills) (MIT License, © JavaScript Mastery)._
+_Rubrik, skala tingkat, dan format ini diadaptasi dari `skills/check/review-guide.md` di [jsmastery-pro/skills](https://github.com/jsmastery-pro/skills) (MIT License, © 2026 JavaScript Mastery). Teks lisensinya ada di `LICENSE-jsmastery.txt`._

@@ -48,7 +48,7 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
    /start-session
    /new-feature [nomor]
    ```
-2. **Baca rencananya.** Claude menulis rencana fitur di `context/features/NN-nama.md`, lalu berhenti dan meminta persetujuan. Bagian terpenting untuk Anda:
+2. **Baca rencananya.** Claude menulis rencana fitur di `context/features/NN-nama-singkat.md`, lalu berhenti dan meminta persetujuan. Bagian terpenting untuk Anda:
    - **Di luar scope**: apa yang sengaja belum dikerjakan.
    - **Acceptance criteria** (AC-1, AC-2, …): daftar perilaku yang harus terbukti. Ini kontraknya. Kalau ada yang kurang, salah, atau berlebihan, koreksi sekarang, karena mengubahnya di atas kertas jauh lebih murah.
    - **Asumsi**: tebakan Claude yang perlu Anda luruskan.
@@ -66,7 +66,7 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 **Checklist per fitur:**
 - [ ] Anda sudah menyetujui rencana fitur (termasuk acceptance criteria)
 - [ ] Pemeriksaan otomatis hijau
-- [ ] Claude sudah membuktikan setiap AC, dan review tidak menyisakan Blocker atau Major
+- [ ] Claude sudah membuktikan setiap AC, dan setiap Blocker dan Major dari review sudah beres
 - [ ] Anda sudah mencoba sendiri dan hasilnya sesuai
 - [ ] Progres tercatat
 - [ ] Titik simpan (commit) dibuat
@@ -104,7 +104,9 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 ```
 /review
 ```
-Reviewer dengan konteks baru memeriksa perubahan di branch ini, lalu menulis temuan berperingkat: 🔴 Blocker (wajib diperbaiki), 🟠 Major (sebaiknya diperbaiki), 🟡 Minor, ⚪ Nit. Kode tidak diubah tanpa persetujuan Anda.
+Reviewer dengan konteks baru memeriksa perubahan di branch ini, lalu menulis temuan berperingkat: 🔴 Blocker (wajib diperbaiki), 🟠 Major (sebaiknya diperbaiki), 🟡 Minor, ⚪ Nit. Temuan yang ditolak Claude ikut dilaporkan beserta alasannya, dan kode tidak diubah tanpa persetujuan Anda.
+
+Jalankan **sebelum** merge. Kalau perubahannya sudah di-merge, sebut nomor PR-nya: `/review PR 2`.
 
 **Mau menambah library atau layanan baru:**
 ```

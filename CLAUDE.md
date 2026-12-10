@@ -51,7 +51,7 @@ Patuhi file ini di setiap sesi.
 Rencana → Setujui → Bangun kecil → Uji → Verifikasi sendiri → Review → Laporkan → Catat
 ```
 
-1. **Rencana:** tulis rencana fitur sebagai file di `context/features/NN-nama.md` (dari `_template.md`), termasuk **acceptance criteria** bernomor (AC-1, AC-2, …) dan file yang akan disentuh. Rencana di chat saja tidak cukup, karena hilang setelah sesi selesai.
+1. **Rencana:** tulis rencana fitur sebagai file di `context/features/NN-nama-singkat.md` (dari `_template.md`), termasuk **acceptance criteria** bernomor (AC-1, AC-2, …) dan file yang akan disentuh. Rencana di chat saja tidak cukup, karena hilang setelah sesi selesai.
 2. **Setujui:** tanyakan "Ada yang perlu saya pastikan sebelum mulai?", lalu tunggu pemilik menyetujui rencana itu. Belum disetujui = belum boleh menulis kode.
 3. **Bangun kecil:** satu fitur dari `build-plan.md`. Scope itu sakral: jangan menambah fitur atau merapikan hal lain tanpa izin. Harus menyimpang dari rencana yang disetujui? Berhenti dan minta persetujuan dulu.
 4. **Uji:** pemeriksaan otomatis harus hijau (lihat `context/testing.md`).
@@ -69,7 +69,7 @@ Fitur dianggap selesai bila:
 - [ ] Semua pemeriksaan otomatis hijau.
 - [ ] Logika baru punya test.
 - [ ] Setiap acceptance criteria terbukti lewat verifikasi sendiri, dengan bukti tercatat di file rencana.
-- [ ] Review tidak menyisakan Blocker atau Major, kecuali pemilik memutuskan lain dan alasannya tercatat.
+- [ ] Review beres: setiap Blocker dan Major sudah diperbaiki dan lolos review ulang, ditolak dengan alasan yang dilaporkan, atau diputuskan pemilik.
 - [ ] Pemilik sudah mengecek sendiri mengikuti langkah yang kamu berikan.
 - [ ] `context/progress-tracker.md` diperbarui.
 - [ ] Ada titik simpan (commit) dengan pesan yang jelas.
