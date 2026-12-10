@@ -33,7 +33,7 @@ context/                  "Memori" project, dibaca Claude sebelum bekerja
   glossary.md             Kamus istilah project
   code-standards.md       Standar kode (untuk Claude)
   testing.md              Definisi "selesai" dan cara menguji
-  library-docs.md         Catatan library, mencegah Claude mengarang
+  library-docs.md         Catatan library dan Agent Skills, mencegah Claude mengarang
   lessons-learned.md      Pelajaran dari kesalahan, untuk memperbaiki kit
   ui/                     Aturan tampilan: workflow, rules, tokens, registry
   designs/                Gambar referensi desain

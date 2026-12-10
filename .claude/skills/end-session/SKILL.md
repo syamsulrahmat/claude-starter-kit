@@ -16,4 +16,4 @@ disable-model-invocation: true
    - `README.md`: bagian status, fitur, dan "Cara menjalankan" bila ada yang berubah (misalnya fitur selesai atau perintah baru)
 3. **Tanyakan ke diri sendiri:** "Apa yang di sesi ini membuat saya salah, bingung, atau berputar-putar?" Catat di `lessons-learned.md`. Tandai `[KIT]` jika berlaku untuk semua project. Usulkan tambahan aturan ke `CLAUDE.md` bila perlu (dengan persetujuan pemilik).
 4. **Simpan:** pekerjaan yang belum di-commit → commit dengan pesan yang jelas (setelah pemilik setuju jika masih setengah jadi).
-5. **Laporkan** ke pemilik maksimal 6 baris: yang selesai, yang berikutnya, dan pengingat: *"Jalankan `git push` untuk mengunggah cadangan ke GitHub."*
+5. **Laporkan** ke pemilik maksimal 6 baris: yang selesai, yang berikutnya, dan status kirim: commit yang belum di-push atau PR yang belum di-merge. Fiturnya sudah dicek pemilik → usulkan langkah **Kirim** (`CLAUDE.md` bagian 4). Belum selesai → usulkan push branch-nya saja sebagai cadangan.

@@ -26,6 +26,7 @@ Kartu Keputusan tentang starter kit itu sendiri. Formatnya sama dengan `context/
 **Rekomendasi Claude:** Pilihan 1, karena kit sudah sejalan dengan pendekatan itu dan hanya perlu menambal celahnya.
 **Keputusan pemilik:** Pilihan 1, dikerjakan dua tahap. Tahap 1 (ini): rencana tertulis, acceptance criteria, `/review`, verifikasi sendiri. Tahap 2 (berikutnya): batas dan jebakan di `CLAUDE.md`, status keputusan Asumsi, Agent Skills resmi per tool, kebersihan sesi.
 **Mahal kalau diganti nanti?** Mudah, karena berupa dokumen dan skill; project lama tetap jalan tanpa file rencana.
+**Tahap 2 (2026-12-10):** `CLAUDE.md` bagian 9 (batas, jangan dipakai, jebakan) dan 10 (jika ragu), status Asumsi, Agent Skills resmi di `library-docs.md`, aturan sesi baru di `PLAYBOOK.md`, dan langkah Kirim.
 **Dampak:** folder baru `context/features/` (dengan `_template.md`); folder `context/reviews/` dibuat otomatis saat `/review` pertama kali dijalankan; skill baru `/review`; `/new-feature`, `/start-session`, `/end-session`, `/audit`, `CLAUDE.md`, `testing.md`, `PLAYBOOK.md`, dan `README.md` disesuaikan.
 
 ### K-001 — Paket backend tidak terikat ke Supabase

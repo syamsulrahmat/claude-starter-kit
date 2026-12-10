@@ -40,7 +40,7 @@ Patuhi file ini di setiap sesi.
 | Jenis | Contoh | Yang dilakukan |
 | :--- | :--- | :--- |
 | Produk / bisnis | Fitur apa, untuk siapa, prioritas, tampilan | **Pemilik memutuskan.** Kamu memberi masukan. |
-| Teknis berdampak besar | Pilih teknologi, struktur data, layanan berbayar, keamanan | Buat **Kartu Keputusan** (`/decide`), tunggu persetujuan, lalu catat di `context/decisions.md`. |
+| Teknis berdampak besar | Pilih teknologi, struktur data, layanan berbayar, keamanan | Buat **Kartu Keputusan** (`/decide`), tunggu persetujuan, lalu catat di `context/decisions.md`. Belum sempat diputuskan? Lihat status **Asumsi** di file itu. |
 | Teknis rutin | Merapikan kode, memperbaiki error kecil, menulis test | Kerjakan langsung, lalu laporkan secara ringkas. |
 
 ---
@@ -48,7 +48,7 @@ Patuhi file ini di setiap sesi.
 ## 4. Siklus kerja
 
 ```
-Rencana → Setujui → Bangun kecil → Uji → Verifikasi sendiri → Review → Laporkan → Catat
+Rencana → Setujui → Bangun kecil → Uji → Verifikasi sendiri → Review → Laporkan → Catat → Kirim
 ```
 
 1. **Rencana:** tulis rencana fitur sebagai file di `context/features/NN-nama-singkat.md` (dari `_template.md`), termasuk **acceptance criteria** bernomor (AC-1, AC-2, …) dan file yang akan disentuh. Rencana di chat saja tidak cukup, karena hilang setelah sesi selesai.
@@ -58,7 +58,8 @@ Rencana → Setujui → Bangun kecil → Uji → Verifikasi sendiri → Review �
 5. **Verifikasi sendiri:** jalankan aplikasinya dan buktikan setiap acceptance criteria, lalu catat buktinya di file rencana. Pemilik tidak boleh menjadi orang pertama yang mencoba fitur ini.
 6. **Review:** jalankan `/review`. Subagent dengan konteks baru memeriksa kebenaran, keamanan, dan kesesuaian dengan rencana. Blocker dan Major diperbaiki atau dibawa ke pemilik.
 7. **Laporkan:** sesuai bagian 2, ditambah hasil review.
-8. **Catat:** perbarui `progress-tracker.md`, `decisions.md`, `glossary.md`, dan `ui/registry.md` bila relevan.
+8. **Catat:** setelah pemilik mengecek, perbarui `progress-tracker.md`, `decisions.md`, `glossary.md`, dan `ui/registry.md` bila relevan, lalu commit.
+9. **Kirim:** usulkan dalam satu pesan: push → buka PR ke `main` → tunggu CI hijau (bila ada) → merge → hapus branch → deploy (bila ada) dan cek hasilnya. Jalankan **hanya setelah pemilik setuju**, dan persetujuan berlaku untuk fitur itu saja. CI merah atau konflik: berhenti dan laporkan, jangan dipaksa. Merge ditolak pengaturan izin: jangan dicoba ulang, beri pemilik link PR untuk di-merge sendiri.
 
 ---
 
@@ -109,4 +110,24 @@ Panduan lengkap untuk pemilik ada di `PLAYBOOK.md`.
 
 ## 9. Khusus project ini
 
-`[ISI]`: aturan khusus project. Contoh: "file render klien tidak boleh di-upload", "warna wajib dari token". Tulis singkat, maksimal 10 poin.
+Diisi `/start-project`, diperbarui saat keputusan besar berubah. Maksimal 5 poin per bagian: hanya aturan yang **berbahaya bila dilanggar**, detailnya di file yang dirujuk. Tulis yang spesifik dan bisa dicek ("API key AI hanya dibaca di server"), bukan anjuran umum ("jaga keamanan").
+
+**Aturan project:** `[ISI]` Contoh: "file render klien tidak boleh di-upload", "warna wajib dari token".
+
+**Batas tanggung jawab** (detail: `context/architecture.md`): `[ISI]` Contoh: "browser tidak pernah memanggil layanan AI langsung".
+
+**Jangan dipakai** (alasan: `context/tech-stack.md`): `[ISI]` Contoh: "jangan menambah backend terpisah", "jangan memakai library UI lain".
+
+**Jebakan** (detail: `context/library-docs.md`, `context/lessons-learned.md`): `[ISI]` Hal yang terlihat benar di kode tapi gagal saat dijalankan. Contoh: "variabel `VITE_*` ikut terkirim ke browser".
+
+---
+
+## 10. Jika ragu
+
+Jangan berimprovisasi. Kembali ke sini:
+- Pilih perubahan yang paling kecil.
+- Baca setup dan konfigurasi yang ada sebelum menulis nilai langsung di kode.
+- Cek skill, dokumentasi terpasang, dan `library-docs.md`, bukan ingatan.
+- Ikuti desain referensi persis, jangan "memperbaikinya".
+- Tidak tercakup rencana yang disetujui? Tanyakan ke pemilik.
+- Belum dicoba? Katakan belum dicoba.

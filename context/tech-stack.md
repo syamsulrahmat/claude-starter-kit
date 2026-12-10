@@ -17,4 +17,8 @@ Ringkasan teknologi untuk pemilik produk dan stakeholder (tim, klien, investor):
 `[ISI]` Contoh: "Di browser pengguna", "Di server Unraid kantor lewat Docker", "Di layanan cloud X".
 
 ## Yang sengaja TIDAK dipakai
-`[ISI]` Teknologi yang dipertimbangkan tapi ditolak, beserta alasannya.
+Alternatif yang terlihat masuk akal tetapi **tidak boleh** dipakai di project ini tanpa Kartu Keputusan baru.
+
+| Teknologi atau cara | Kenapa tidak | Yang dipakai |
+| :--- | :--- | :--- |
+| `[ISI]` | | |

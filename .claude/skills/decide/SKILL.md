@@ -26,4 +26,4 @@ Aturan:
 - Setiap istilah dijelaskan atau ditautkan ke `glossary.md`.
 - Jujur soal ketidakpastian.
 
-4. Setelah pemilik menjawab: catat di `context/decisions.md` (nomor K-xxx berikutnya), perbarui `tech-stack.md` jika teknologinya berubah, dan tambahkan istilah baru ke `glossary.md`.
+4. Setelah pemilik menjawab: catat di `context/decisions.md` (nomor K-xxx berikutnya; pemilik menjawab "lanjut dulu" → status `Asumsi`, ikuti aturannya di file itu; mengesahkan Asumsi lama → perbarui kartu yang sama), perbarui `tech-stack.md` jika teknologinya berubah, dan tambahkan istilah baru ke `glossary.md`.

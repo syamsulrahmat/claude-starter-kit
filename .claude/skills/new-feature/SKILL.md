@@ -12,7 +12,7 @@ Fitur: $ARGUMENTS (kosong = ambil "Berikutnya" dari `context/progress-tracker.md
 2. **Branch:** pastikan ada di `feature/<nomor>-<nama-singkat>`.
 3. **Rencana tertulis:** salin `context/features/_template.md` menjadi `context/features/NN-nama-singkat.md`, lalu isi semua bagian sampai **Rencana uji**. Status: `Rencana`.
    - Acceptance criteria (AC) diturunkan dari definisi fitur di build-plan. Bernomor, dan masing-masing bisa dibuktikan ya atau tidak. Tidak menambah perilaku di luar definisi fitur.
-   - Ada keputusan teknis besar? Buat Kartu Keputusan (`/decide`) dulu, lalu tulis nomornya di rencana.
+   - Ada keputusan teknis besar? Buat Kartu Keputusan (`/decide`) dulu, lalu tulis nomornya di rencana. Pemilik memilih "lanjut dulu"? Catat sebagai kartu berstatus `Asumsi`.
 4. **Minta persetujuan:** sampaikan ringkasan maksimal 10 baris (tujuan, daftar AC, file utama, risiko) beserta path file rencana. Tanyakan: "Ada yang perlu saya pastikan sebelum mulai?" Tunggu pemilik menyetujui, lalu ubah Status menjadi `Disetujui` dan isi tanggalnya. **Belum disetujui = belum boleh menulis kode.**
 5. **Bangun** bertahap:
    - Fitur menyentuh tampilan → jalankan gerbang `build-ui`.
@@ -27,5 +27,6 @@ Fitur: $ARGUMENTS (kosong = ambil "Berikutnya" dari `context/progress-tracker.md
 8. **Review:** jalankan skill `review`. Blocker dan Major yang masih di dalam scope fitur → perbaiki, ulangi langkah 6–7 untuk bagian yang tersentuh, lalu jalankan putaran review berikutnya sampai beres menurut definisi di skill itu. Temuan di luar scope atau yang butuh keputusan → bawa ke pemilik, jangan diperbaiki diam-diam. Isi **Hasil → Review**, lalu ubah Status menjadi `Dibangun`.
 9. **Laporkan:** apa yang berubah (ringkas, bebas jargon), **langkah cek untuk pemilik** dari tabel Rencana uji (rujuk nomor AC; konkret: buka apa, klik apa, harus terlihat apa), hasil review dalam satu kalimat beserta temuan yang tersisa **dan yang kamu tolak**, dan apa yang belum selesai.
 10. Setelah pemilik mengonfirmasi: ubah Status menjadi `Selesai`, perbarui `progress-tracker.md`, `ui/registry.md`, dan `glossary.md`, **baru commit** semuanya bersama kode, file rencana, dan file review (Conventional Commit).
+11. **Kirim:** minta pemilik menjalankan `/end-session` dulu, supaya catatan sesi ikut masuk ke PR yang sama. Skill itu yang mengusulkan langkah Kirim (`CLAUDE.md` bagian 4). Pemilik ingin langsung kirim? Usulkan sekarang, lalu tunggu persetujuannya.
 
 Jangan menyentuh fitur berikutnya sebelum fitur ini tuntas.

@@ -57,11 +57,19 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 3. Kalau Claude berhenti dan bertanya di tengah jalan, itu memang disengaja. Jawab pertanyaannya.
 4. Sebelum melapor, Claude **mencoba sendiri** setiap AC dan menjalankan **review** oleh reviewer dengan konteks baru. Laporan yang Anda terima berisi hasil review dan langkah cek per AC.
 5. **Verifikasi** hasilnya mengikuti langkah dari Claude sebelum menyetujui.
-6. Tutup sesi dengan:
+6. Setelah Anda menyatakan sesuai, tutup catatan sesi dengan:
    ```
    /end-session
    ```
-7. Unggah cadangan ke GitHub: `git push`.
+   Jalankan ini **sebelum** merge, supaya catatannya ikut masuk ke PR yang sama.
+7. **Kirim.** Claude mengusulkan urutan push → PR → merge → deploy, lalu menjalankannya setelah Anda setuju. Kalau Claude tidak diizinkan melakukan merge, Anda akan diberi link PR: klik **Merge pull request**, lalu **Delete branch**, lalu kabari Claude.
+
+**Kapan membuka sesi baru:** semua status tersimpan di file, jadi sesi baru tidak kehilangan apa pun. Percakapan yang panjang justru membuat Claude lebih mudah lupa aturan dan lebih boros kuota. Jalankan `/end-session`, lalu buka sesi baru:
+- setiap pindah ke fitur lain;
+- setelah rencana fitur besar disetujui, sebelum kodenya dibangun;
+- saat Claude mulai mengulang kesalahan yang sama.
+
+Satu repo, satu sesi yang mengubah file. Dua sesi sekaligus di repo yang sama bisa saling menimpa.
 
 **Checklist per fitur:**
 - [ ] Anda sudah menyetujui rencana fitur (termasuk acceptance criteria)
@@ -70,6 +78,7 @@ Biasanya ini menyiapkan kerangka project dan pemeriksaan otomatis. Claude akan m
 - [ ] Anda sudah mencoba sendiri dan hasilnya sesuai
 - [ ] Progres tercatat
 - [ ] Titik simpan (commit) dibuat
+- [ ] Sudah dikirim: PR di-merge ke `main`
 
 ---
 
@@ -144,5 +153,5 @@ Tahap 0  buat repo dari template
 Tahap 1  /start-project → rencana + teknologi disetujui
 Tahap 2  desain → token tampilan
 Tahap 3  /new-feature 01 → fondasi dicek
-Tahap 4  ulangi: /start-session → /new-feature N → setujui rencana → cek sendiri → /end-session → git push
+Tahap 4  ulangi: /start-session → /new-feature N → setujui rencana → cek sendiri → /end-session → kirim (PR)
 ```
