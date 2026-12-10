@@ -78,12 +78,18 @@ Tulis ke path yang diberikan:
 ```markdown
 # Review: <branch>, <YYYY-MM-DD>
 
-**Cakupan:** <N> file, <branch terhadap main | belum di-commit>
+**Cakupan:** <N> file (<n> di antaranya baru dan belum di-commit), <branch terhadap main | PR N | A..B>
+**Putaran:** <N>
 **Rencana fitur:** <path, atau "tidak ada">
 **Verdict:** <Approve | Approve with nits | Changes requested | Blocked>
 
 ## Ringkasan
 <2–4 kalimat: apa yang dilakukan perubahan ini, kualitas secara umum, masalah utamanya.>
+
+## Temuan putaran sebelumnya
+| Temuan | Status | Bukti |
+| :--- | :--- | :--- |
+| <tingkat dan judul> | <Beres / Belum beres / Ditolak / Diputuskan pemilik> | <file:baris, atau cara memeriksanya> |
 
 ## Blocker
 ### 🔴 <judul singkat>, `path/file.ts:42`
@@ -109,7 +115,7 @@ Tulis ke path yang diberikan:
 <apa yang sudah teruji, logika atau AC mana yang belum>
 ```
 
-Hapus bagian tingkat yang kosong. Jangan menulis judul "Blocker" tanpa isi.
+Hapus bagian **Temuan putaran sebelumnya** di putaran 1. Hapus juga bagian tingkat yang kosong. Jangan menulis judul "Blocker" tanpa isi.
 
 ## Ringkasan yang dikirim balik
 
@@ -130,4 +136,4 @@ KEKUATAN: <satu atau dua hal>
 
 ---
 
-_Rubrik, skala tingkat, dan format ini diadaptasi dari `skills/check/review-guide.md` di [jsmastery-pro/skills](https://github.com/jsmastery-pro/skills) (MIT License, © JavaScript Mastery)._
+_Rubrik, skala tingkat, dan format ini diadaptasi dari `skills/check/review-guide.md` di [jsmastery-pro/skills](https://github.com/jsmastery-pro/skills) (MIT License, © 2026 JavaScript Mastery). Teks lisensinya ada di `LICENSE-jsmastery.txt`._

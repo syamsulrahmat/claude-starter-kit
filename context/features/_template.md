@@ -51,8 +51,8 @@ _Diisi setelah dibangun. Tulis yang benar-benar terjadi, bukan yang diharapkan._
 | AC-1 | ✅ / ❌ / Perlu pemilik | [apa yang dicoba dan apa yang terlihat: output, screenshot, ukuran layar] |
 
 ### Review
-**Verdict:** [Approve / Approve with nits / Changes requested / Blocked] · **File:** `context/reviews/...`
-[Blocker dan Major beserta tindak lanjutnya: diperbaiki, ditolak dengan alasan, atau diputuskan pemilik.]
+**Verdict:** [Approve / Approve with nits / Changes requested / Blocked] · **Putaran:** [N] · **File:** `context/reviews/...`
+[Verdict putaran terakhir. Blocker dan Major beserta tindak lanjutnya: diperbaiki, ditolak dengan alasan, atau diputuskan pemilik.]
 
 ### Perubahan dari rencana
 [Apa yang berbeda dari rencana yang disetujui, kenapa, dan kapan pemilik menyetujuinya. Kosong berarti tidak ada.]

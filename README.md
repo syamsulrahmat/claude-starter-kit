@@ -29,16 +29,17 @@ context/                  "Memori" project, dibaca Claude sebelum bekerja
   features/               Rencana tertulis per fitur, dengan acceptance criteria dan bukti verifikasi
   reviews/                Hasil /review (dibuat otomatis)
   progress-tracker.md     Posisi kerja saat ini (diperbarui tiap sesi)
-  decisions.md            Kartu Keputusan yang sudah Anda setujui
+  decisions.md            Kartu Keputusan: yang disetujui dan yang masih Asumsi
   glossary.md             Kamus istilah project
   code-standards.md       Standar kode (untuk Claude)
   testing.md              Definisi "selesai" dan cara menguji
-  library-docs.md         Catatan library, mencegah Claude mengarang
+  library-docs.md         Catatan library dan Agent Skills, mencegah Claude mengarang
   lessons-learned.md      Pelajaran dari kesalahan, untuk memperbaiki kit
   ui/                     Aturan tampilan: workflow, rules, tokens, registry
   designs/                Gambar referensi desain
 packs/                    Tambahan per jenis teknologi (pilih yang dipakai)
 global-skills/            Perintah yang dipasang sekali per komputer (/new-project)
+kit/                      Riwayat kit ini sendiri; dibuang /start-project di project baru
 ```
 
 ## Skills (perintah alur kerja)
