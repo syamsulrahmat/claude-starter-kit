@@ -53,6 +53,7 @@ Ketik di Claude Code:
 | `/new-feature 03` | Mengerjakan satu fitur bernomor sampai tuntas |
 | `/decide` | Ada pilihan teknis: Claude membuat Kartu Keputusan |
 | `/explain` | Penjelasan ringkas sebuah istilah, teknologi, atau bagian kode |
+| `/model-advisor` | Saran model Claude dan effort yang cocok untuk sebuah tugas |
 | `/debug` | Ada error: Claude mencari akar masalah dulu, tidak menebak-nebak |
 | `/build-ui` | Membuat tampilan: wajib ada referensi desain |
 | `/review` | Reviewer dengan konteks baru mencari bug dan celah keamanan sebelum merge |

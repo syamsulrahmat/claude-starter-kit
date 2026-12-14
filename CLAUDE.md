@@ -103,7 +103,7 @@ Jika perbaikan yang sama gagal **2 kali**:
 
 ## 8. Skills
 
-`/start-project` · `/start-session` · `/new-feature` · `/decide` · `/explain` · `/debug` · `/build-ui` · `/review` · `/audit` · `/end-session`
+`/start-project` · `/start-session` · `/new-feature` · `/decide` · `/explain` · `/model-advisor` · `/debug` · `/build-ui` · `/review` · `/audit` · `/end-session`
 
 Panduan lengkap untuk pemilik ada di `PLAYBOOK.md`.
 
