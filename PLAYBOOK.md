@@ -100,6 +100,11 @@ Satu repo, satu sesi yang mengubah file. Dua sesi sekaligus di repo yang sama bi
 /explain [istilah atau teknologi]
 ```
 
+**Bingung memilih model untuk sebuah tugas:**
+```
+/model-advisor [tugas yang akan dikerjakan]
+```
+
 **Ada error:**
 ```
 /debug [apa yang terjadi, langkah yang Anda lakukan, dan pesan error atau screenshot]

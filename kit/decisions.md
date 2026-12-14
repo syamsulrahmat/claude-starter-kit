@@ -4,6 +4,18 @@ Kartu Keputusan tentang starter kit itu sendiri. Formatnya sama dengan `context/
 
 ---
 
+### K-004 — Skill `/model-advisor` untuk memilih model per tugas
+**Tanggal:** 2026-12-15 · **Status:** Disetujui
+**Masalahnya:** Pemilik tidak punya pegangan untuk memilih model Claude yang cocok per tugas. Model terlalu kecil di tugas berisiko menghasilkan kesalahan mahal, sedangkan model terbesar di tugas rutin memboroskan biaya dan waktu.
+**Pilihan:**
+1. Skill `/model-advisor` yang hanya menyarankan: menilai tugas dengan 5 pertanyaan, mengecek daftar model terbaru dari sumber resmi, lalu memberi satu rekomendasi beserta trade-off. Plus: sejalan dengan skill lain, tidak mengubah pengaturan apa pun, tidak basi karena nama model dicek ulang. Minus: tabel pemetaan awal berasal dari penilaian, belum diukur.
+2. Tabel model per tugas yang ditulis tetap di `CLAUDE.md`. Plus: tanpa skill baru. Minus: cepat basi saat daftar model berubah, dan tidak menimbang konteks tugas.
+3. Tidak berubah. Plus: tidak ada kerja. Minus: pemilihan model tetap tebakan.
+**Rekomendasi Claude:** Pilihan 1, karena saran bergantung pada tugas dan daftar model berubah-ubah.
+**Keputusan pemilik:** Pilihan 1 (meminta skill dibuat dan K-004 ditambahkan ke PR yang sama)
+**Mahal kalau diganti nanti?** Mudah, karena hanya satu skill dan tiga baris daftar.
+**Dampak:** skill baru `.claude/skills/model-advisor/`; `README.md`, `CLAUDE.md` bagian 8, dan `PLAYBOOK.md` disesuaikan. Tabel pemetaan perlu ditinjau setelah beberapa kali dipakai.
+
 ### K-003 — Riwayat kit dipisah dari template
 **Tanggal:** 2026-12-10 · **Status:** Disetujui
 **Masalahnya:** Kartu Keputusan dan hasil review tentang kit tersimpan di `context/`, sehingga ikut tersalin ke setiap project baru seolah-olah milik project itu.
