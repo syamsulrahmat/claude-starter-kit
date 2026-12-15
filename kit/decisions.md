@@ -4,6 +4,18 @@ Kartu Keputusan tentang starter kit itu sendiri. Formatnya sama dengan `context/
 
 ---
 
+### K-005 — `/model-advisor` menyarankan tugas berikutnya, otomatis dari `/end-session`
+**Tanggal:** 2026-12-15 · **Status:** Disetujui
+**Masalahnya:** `/model-advisor` hanya membantu sebelum tugas dikerjakan. Sesudah tugas selesai, pemilik masih harus memutuskan sendiri tugas berikutnya, modelnya, dan perlu tidaknya sesi baru, padahal sesi yang terus dipakai untuk tugas lain memboroskan token.
+**Pilihan:**
+1. Mode lanjut di `model-advisor` (bagian 6), dipanggil otomatis oleh langkah laporan `/end-session`. Plus: pemilik tidak perlu ingat memanggil, satu baris di laporan akhir. Minus: dua skill harus dirawat serasi.
+2. Mode lanjut hanya lewat `/model-advisor lanjut`. Plus: `/end-session` tidak berubah. Minus: mudah terlupa.
+3. Tidak berubah. Minus: keputusan model dan sesi tetap tebakan.
+**Rekomendasi Claude:** Pilihan 1, karena `/end-session` adalah titik yang sudah pasti dilewati dan di situ "berikutnya apa" ditetapkan.
+**Keputusan pemilik:** Pilihan 1 (otomatis, dikerjakan di kit dulu, baru disalin ke project)
+**Mahal kalau diganti nanti?** Mudah, karena hanya dua skill; project yang sudah menyalin perlu disalin ulang.
+**Dampak:** `model-advisor` (bagian 6 dan petunjuk argumen), `end-session` langkah 5 (laporan jadi maksimal 7 baris). Penghematan token hanya perkiraan, tidak diukur.
+
 ### K-004 — Skill `/model-advisor` untuk memilih model per tugas
 **Tanggal:** 2026-12-15 · **Status:** Disetujui
 **Masalahnya:** Pemilik tidak punya pegangan untuk memilih model Claude yang cocok per tugas. Model terlalu kecil di tugas berisiko menghasilkan kesalahan mahal, sedangkan model terbesar di tugas rutin memboroskan biaya dan waktu.
