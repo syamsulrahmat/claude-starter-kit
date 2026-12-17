@@ -119,6 +119,7 @@ Agent yang berbeda (Claude, Codex, Antigravity, dan lainnya) bekerja di repo yan
 - **Pasang hook sekali per clone:** `git config core.hooksPath .githooks`
 - **Handoff:** setiap sesi yang mengubah sesuatu ditutup dengan `context/handoffs/YYYY-MM-DD-<agent>-<fitur>.md` memakai template di `context/handoffs/README.md`, dan entri di `progress-tracker.md`.
 - **Dilarang tanpa izin eksplisit pemilik:** `git push --force`, `git reset --hard`, `git clean -fd`, `git merge` ke `main` secara lokal, dan `gh pr merge`.
+- **Jangan pindah branch di folder pemilik.** Agent tidak mengganti branch, melakukan checkout, atau membuat commit di folder kerja pemilik yang sedang dipakai untuk pekerjaan lain. Kerjakan di worktree sendiri, misalnya `git worktree add <folder> -b <branch> origin/main`. Jika tidak ada worktree yang disiapkan, tanya dulu.
 - **Jangan commit** `.env`, file kunci, atau file yang berisi data klien.
 
 ---
