@@ -1,0 +1,17 @@
+name: Agent trailer
+
+on:
+  pull_request:
+
+jobs:
+  trailer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 'Setiap commit PR punya trailer Agent:'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: scripts/check-agent-trailer.sh --range "origin/${BASE_REF}..${HEAD_SHA}"

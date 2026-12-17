@@ -22,4 +22,4 @@ Lapis 3 dan 4 ada supaya pemilik menerima fitur yang sudah dicoba dan sudah di-r
 - Jangan menghapus atau melemahkan test supaya lulus. Kalau test-nya yang salah, jelaskan kenapa.
 
 ## Definisi selesai
-Lihat `CLAUDE.md` bagian 5.
+Lihat `AGENTS.md` bagian 5.

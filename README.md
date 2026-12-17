@@ -16,7 +16,7 @@ Hasilnya: pengembangan berbantuan AI yang konsisten antar sesi dan antar project
 ## Isi kit
 
 ```
-CLAUDE.md                 Aturan utama, dibaca Claude otomatis di setiap sesi
+AGENTS.md               Aturan utama (dibaca Codex dan agent lain); CLAUDE.md memuatnya untuk Claude
 PLAYBOOK.md               Panduan Anda: tahapan project + prompt siap-copy
 .claude/
   settings.json           Pengaman: perintah berbahaya diblokir

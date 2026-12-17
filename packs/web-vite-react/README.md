@@ -16,6 +16,8 @@ Aplikasi web *client-side*: seluruh logika berjalan di browser pengguna tanpa ba
 ## Yang dipasang
 - `files/eslint.config.js`, `files/.prettierrc.json`, `files/.prettierignore`: pemeriksa kode.
 - `files/.github/workflows/ci.yml`: pemeriksaan otomatis di GitHub setiap push.
+- `files/.github/workflows/agent-trailer.yml`: tiap commit di PR wajib punya baris `Agent:` (aturan lintas agent, `AGENTS.md` bagian 8).
+- `files/.githooks/commit-msg` + `files/scripts/check-agent-trailer.sh`: hook lokal dengan pemeriksaan yang sama. Pasang sekali per clone: `git config core.hooksPath .githooks`.
 - `files/.claude/hooks/format-file.mjs` + `settings.json`: kode dirapikan otomatis setiap kali Claude mengedit file.
 - `files/.editorconfig`.
 

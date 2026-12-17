@@ -30,6 +30,6 @@ Fitur: $ARGUMENTS (kosong = ambil "Berikutnya" dari `context/progress-tracker.md
 8. **Review:** jalankan skill `review`. Blocker dan Major yang masih di dalam scope fitur → perbaiki, ulangi langkah 6–7 untuk bagian yang tersentuh, lalu jalankan putaran review berikutnya sampai beres menurut definisi di skill itu. Temuan di luar scope atau yang butuh keputusan → bawa ke pemilik, jangan diperbaiki diam-diam. Isi **Hasil → Review**, lalu ubah Status menjadi `Dibangun`.
 9. **Laporkan:** apa yang berubah (ringkas, bebas jargon), **langkah cek untuk pemilik** dari tabel Rencana uji (rujuk nomor AC; konkret: buka apa, klik apa, harus terlihat apa), hasil review dalam satu kalimat beserta temuan yang tersisa **dan yang kamu tolak**, dan apa yang belum selesai.
 10. Setelah pemilik mengonfirmasi: ubah Status menjadi `Selesai`, perbarui `progress-tracker.md`, `ui/registry.md`, dan `glossary.md`, **baru commit** semuanya bersama kode, file rencana, dan file review (Conventional Commit).
-11. **Kirim:** minta pemilik menjalankan `/end-session` dulu, supaya catatan sesi ikut masuk ke PR yang sama. Skill itu yang mengusulkan langkah Kirim (`CLAUDE.md` bagian 4). Pemilik ingin langsung kirim? Usulkan sekarang, lalu tunggu persetujuannya.
+11. **Kirim:** minta pemilik menjalankan `/end-session` dulu, supaya catatan sesi ikut masuk ke PR yang sama. Skill itu yang mengusulkan langkah Kirim (`AGENTS.md` bagian 4). Pemilik ingin langsung kirim? Usulkan sekarang, lalu tunggu persetujuannya.
 
 Jangan menyentuh fitur berikutnya sebelum fitur ini tuntas.
