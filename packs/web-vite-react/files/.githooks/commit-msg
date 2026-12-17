@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Hook commit-msg: menolak commit tanpa baris "Agent: <nama>" (lihat AGENTS.md bagian 8).
+# Pasang sekali per clone: git config core.hooksPath .githooks
+exec "$(git rev-parse --show-toplevel)/scripts/check-agent-trailer.sh" --file "$1"

@@ -4,6 +4,20 @@ Kartu Keputusan tentang starter kit itu sendiri. Formatnya sama dengan `context/
 
 ---
 
+### K-006 — Aturan agent di `AGENTS.md`, `CLAUDE.md` hanya memuatnya
+**Tanggal:** 2026-12-18 · **Status:** Disetujui ("ya, terapkan perubahan itu di kit, kemudian di project")
+**Masalahnya:** Codex membaca `AGENTS.md`, tidak membaca `CLAUDE.md`. Dua file aturan yang disalin akan saling menyimpang, dan agent lain bisa melewatkan aturan penting.
+**Pilihan:**
+1. Dua file lengkap, disalin dan dijaga manual. Plus: tidak ada ketergantungan. Minus: mudah tidak sinkron.
+2. `AGENTS.md` berisi seluruh aturan, `CLAUDE.md` hanya `@AGENTS.md` ditambah bagian khusus Claude (daftar skill). Plus: satu sumber. Minus: rujukan "bagian N" di skill harus diganti.
+**Rekomendasi Claude:** 2.
+**Keputusan pemilik:** 2.
+**Mahal kalau diganti nanti?** Mudah, karena isinya dokumen. Rujukan "bagian N" tetap cocok karena nomor bagian dipertahankan.
+**Dampak:**
+- `AGENTS.md` baru (bagian 8 "Kerja lintas agent": branch, author, trailer `Agent:`, handoff). `CLAUDE.md` dipangkas menjadi `@AGENTS.md` dan daftar skill.
+- Rujukan "`CLAUDE.md` bagian N" di skill dan `context/` diganti menjadi "`AGENTS.md` bagian N". Riwayat di `kit/reviews/` dan kartu lama tidak diubah.
+- Paket `web-vite-react` membawa hook `commit-msg`, `scripts/check-agent-trailer.sh`, dan CI `agent-trailer.yml`. Folder `context/handoffs/` baru.
+
 ### K-005 — `/model-advisor` menyarankan tugas berikutnya, otomatis dari `/end-session`
 **Tanggal:** 2026-12-15 · **Status:** Disetujui
 **Masalahnya:** `/model-advisor` hanya membantu sebelum tugas dikerjakan. Sesudah tugas selesai, pemilik masih harus memutuskan sendiri tugas berikutnya, modelnya, dan perlu tidaknya sesi baru, padahal sesi yang terus dipakai untuk tugas lain memboroskan token.
